@@ -1,0 +1,22 @@
+{
+  "name": "spherical-tree-demo",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kchobantonov/spherical-tree.git",
+    "directory": "apps/spherical-tree-demo"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vp dev",
+    "build": "tsc --noEmit && vp build"
+  },
+  "dependencies": {
+    "@chobantonov/spherical-tree": "workspace:*",
+    "@chobantonov/spherical-tree-core": "workspace:*"
+  },
+  "devDependencies": {
+    "vite-plus": "catalog:"
+  }
+}

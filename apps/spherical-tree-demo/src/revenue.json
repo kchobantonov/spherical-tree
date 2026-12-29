@@ -1,0 +1,194 @@
+{
+  "id": "markets",
+  "label": {
+    "en": "Revenue",
+    "de": "Umsatz",
+    "bg": "Приходи"
+  },
+  "children": [
+    {
+      "id": "markets0",
+      "label": {
+        "en": "Europe",
+        "de": "Europa",
+        "bg": "Европа"
+      },
+      "children": [
+        {
+          "id": "markets00",
+          "label": {
+            "en": "Germany",
+            "de": "Deutschland",
+            "bg": "Германия"
+          },
+          "data": {
+            "value": 385000,
+            "previous": 360000
+          }
+        },
+        {
+          "id": "markets01",
+          "label": {
+            "en": "Bulgaria",
+            "de": "Bulgarien",
+            "bg": "България"
+          },
+          "data": {
+            "value": 94000,
+            "previous": 79000
+          }
+        },
+        {
+          "id": "markets02",
+          "label": {
+            "en": "Spain",
+            "de": "Spanien",
+            "bg": "Испания"
+          },
+          "data": {
+            "value": 152000,
+            "previous": 165000
+          }
+        }
+      ]
+    },
+    {
+      "id": "markets1",
+      "label": {
+        "en": "Asia Pacific",
+        "de": "Asien-Pazifik",
+        "bg": "Азия и Океания"
+      },
+      "children": [
+        {
+          "id": "markets10",
+          "label": {
+            "en": "Japan",
+            "de": "Japan",
+            "bg": "Япония"
+          },
+          "data": {
+            "value": 320000,
+            "previous": 263000
+          }
+        },
+        {
+          "id": "markets11",
+          "label": {
+            "en": "Singapore",
+            "de": "Singapur",
+            "bg": "Сингапур"
+          },
+          "data": {
+            "value": 193000,
+            "previous": 167000
+          }
+        },
+        {
+          "id": "markets12",
+          "label": {
+            "en": "Australia",
+            "de": "Australien",
+            "bg": "Австралия"
+          },
+          "data": {
+            "value": 216000,
+            "previous": 209000
+          }
+        }
+      ]
+    },
+    {
+      "id": "markets2",
+      "label": {
+        "en": "Americas",
+        "de": "Amerika",
+        "bg": "Америка"
+      },
+      "children": [
+        {
+          "id": "markets20",
+          "label": {
+            "en": "Canada",
+            "de": "Kanada",
+            "bg": "Канада"
+          },
+          "data": {
+            "value": 287000,
+            "previous": 244000
+          }
+        },
+        {
+          "id": "markets21",
+          "label": {
+            "en": "Brazil",
+            "de": "Brasilien",
+            "bg": "Бразилия"
+          },
+          "data": {
+            "value": 138000,
+            "previous": 141000
+          }
+        },
+        {
+          "id": "markets22",
+          "label": {
+            "en": "Mexico",
+            "de": "Mexiko",
+            "bg": "Мексико"
+          },
+          "data": {
+            "value": 127000,
+            "previous": 112000
+          }
+        }
+      ]
+    },
+    {
+      "id": "markets3",
+      "label": {
+        "en": "Africa",
+        "de": "Afrika",
+        "bg": "Африка"
+      },
+      "children": [
+        {
+          "id": "markets30",
+          "label": {
+            "en": "Kenya",
+            "de": "Kenia",
+            "bg": "Кения"
+          },
+          "data": {
+            "value": 122000,
+            "previous": 99000
+          }
+        },
+        {
+          "id": "markets31",
+          "label": {
+            "en": "Morocco",
+            "de": "Marokko",
+            "bg": "Мароко"
+          },
+          "data": {
+            "value": 98000,
+            "previous": 113000
+          }
+        },
+        {
+          "id": "markets32",
+          "label": {
+            "en": "Ghana",
+            "de": "Ghana",
+            "bg": "Гана"
+          },
+          "data": {
+            "value": 84000,
+            "previous": 65000
+          }
+        }
+      ]
+    }
+  ]
+}

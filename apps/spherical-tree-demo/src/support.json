@@ -1,0 +1,194 @@
+{
+  "id": "cases",
+  "label": {
+    "en": "Open tickets",
+    "de": "Offene Tickets",
+    "bg": "Отворени заявки"
+  },
+  "children": [
+    {
+      "id": "cases0",
+      "label": {
+        "en": "Accounts",
+        "de": "Konten",
+        "bg": "Профили"
+      },
+      "children": [
+        {
+          "id": "cases00",
+          "label": {
+            "en": "Sign-in",
+            "de": "Anmeldung",
+            "bg": "Вход"
+          },
+          "data": {
+            "value": 43,
+            "previous": 65
+          }
+        },
+        {
+          "id": "cases01",
+          "label": {
+            "en": "Permissions",
+            "de": "Zugriff",
+            "bg": "Достъп"
+          },
+          "data": {
+            "value": 21,
+            "previous": 18
+          }
+        },
+        {
+          "id": "cases02",
+          "label": {
+            "en": "Profile",
+            "de": "Profil",
+            "bg": "Настройки"
+          },
+          "data": {
+            "value": 17,
+            "previous": 19
+          }
+        }
+      ]
+    },
+    {
+      "id": "cases1",
+      "label": {
+        "en": "Shipping",
+        "de": "Versand",
+        "bg": "Доставки"
+      },
+      "children": [
+        {
+          "id": "cases10",
+          "label": {
+            "en": "Tracking",
+            "de": "Verfolgung",
+            "bg": "Проследяване"
+          },
+          "data": {
+            "value": 14,
+            "previous": 26
+          }
+        },
+        {
+          "id": "cases11",
+          "label": {
+            "en": "Delays",
+            "de": "Verspätungen",
+            "bg": "Забавяния"
+          },
+          "data": {
+            "value": 59,
+            "previous": 29
+          }
+        },
+        {
+          "id": "cases12",
+          "label": {
+            "en": "Damage",
+            "de": "Schäden",
+            "bg": "Повреди"
+          },
+          "data": {
+            "value": 15,
+            "previous": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "cases2",
+      "label": {
+        "en": "Payments",
+        "de": "Zahlungen",
+        "bg": "Плащания"
+      },
+      "children": [
+        {
+          "id": "cases20",
+          "label": {
+            "en": "Invoices",
+            "de": "Rechnungen",
+            "bg": "Фактури"
+          },
+          "data": {
+            "value": 24,
+            "previous": 26
+          }
+        },
+        {
+          "id": "cases21",
+          "label": {
+            "en": "Refunds",
+            "de": "Erstattungen",
+            "bg": "Възстановяване"
+          },
+          "data": {
+            "value": 33,
+            "previous": 24
+          }
+        },
+        {
+          "id": "cases22",
+          "label": {
+            "en": "Cards",
+            "de": "Karten",
+            "bg": "Карти"
+          },
+          "data": {
+            "value": 8,
+            "previous": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "cases3",
+      "label": {
+        "en": "Returns",
+        "de": "Rückgaben",
+        "bg": "Връщания"
+      },
+      "children": [
+        {
+          "id": "cases30",
+          "label": {
+            "en": "Labels",
+            "de": "Etiketten",
+            "bg": "Етикети"
+          },
+          "data": {
+            "value": 13,
+            "previous": 21
+          }
+        },
+        {
+          "id": "cases31",
+          "label": {
+            "en": "Collection",
+            "de": "Abholung",
+            "bg": "Вземане"
+          },
+          "data": {
+            "value": 22,
+            "previous": 16
+          }
+        },
+        {
+          "id": "cases32",
+          "label": {
+            "en": "Exchanges",
+            "de": "Umtausch",
+            "bg": "Замяна"
+          },
+          "data": {
+            "value": 11,
+            "previous": 19
+          }
+        }
+      ]
+    }
+  ]
+}

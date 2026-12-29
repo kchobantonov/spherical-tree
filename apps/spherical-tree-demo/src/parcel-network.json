@@ -1,0 +1,5890 @@
+{
+  "id": "network",
+  "label": {
+    "en": "Parcel network",
+    "de": "Paketnetz",
+    "bg": "Мрежа за пратки"
+  },
+  "children": [
+    {
+      "id": "europe",
+      "label": {
+        "en": "Europe",
+        "de": "Europa",
+        "bg": "Европа"
+      },
+      "children": [
+        {
+          "id": "ber",
+          "label": {
+            "en": "Berlin",
+            "de": "Berlin",
+            "bg": "Берлин"
+          },
+          "children": [
+            {
+              "id": "ber-inbound",
+              "label": {
+                "en": "BER · Inbound",
+                "de": "BER · Wareneingang",
+                "bg": "BER · Приемане"
+              },
+              "children": [
+                {
+                  "id": "ber-inbound-1",
+                  "label": {
+                    "en": "BER · Inbound 1",
+                    "de": "BER · Wareneingang 1",
+                    "bg": "BER · Приемане 1"
+                  },
+                  "data": {
+                    "value": 190,
+                    "previous": 143
+                  }
+                },
+                {
+                  "id": "ber-inbound-2",
+                  "label": {
+                    "en": "BER · Inbound 2",
+                    "de": "BER · Wareneingang 2",
+                    "bg": "BER · Приемане 2"
+                  },
+                  "data": {
+                    "value": 273,
+                    "previous": 220
+                  }
+                },
+                {
+                  "id": "ber-inbound-3",
+                  "label": {
+                    "en": "BER · Inbound 3",
+                    "de": "BER · Wareneingang 3",
+                    "bg": "BER · Приемане 3"
+                  },
+                  "data": {
+                    "value": 356,
+                    "previous": 306
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ber-sortation",
+              "label": {
+                "en": "BER · Sortation",
+                "de": "BER · Sortierung",
+                "bg": "BER · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "ber-sortation-1",
+                  "label": {
+                    "en": "BER · Sortation 1",
+                    "de": "BER · Sortierung 1",
+                    "bg": "BER · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 429,
+                    "previous": 345
+                  }
+                },
+                {
+                  "id": "ber-sortation-2",
+                  "label": {
+                    "en": "BER · Sortation 2",
+                    "de": "BER · Sortierung 2",
+                    "bg": "BER · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 512,
+                    "previous": 440
+                  }
+                },
+                {
+                  "id": "ber-sortation-3",
+                  "label": {
+                    "en": "BER · Sortation 3",
+                    "de": "BER · Sortierung 3",
+                    "bg": "BER · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 595,
+                    "previous": 544
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ber-dispatch",
+              "label": {
+                "en": "BER · Dispatch",
+                "de": "BER · Versand",
+                "bg": "BER · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "ber-dispatch-1",
+                  "label": {
+                    "en": "BER · Dispatch 1",
+                    "de": "BER · Versand 1",
+                    "bg": "BER · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 668,
+                    "previous": 574
+                  }
+                },
+                {
+                  "id": "ber-dispatch-2",
+                  "label": {
+                    "en": "BER · Dispatch 2",
+                    "de": "BER · Versand 2",
+                    "bg": "BER · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 751,
+                    "previous": 687
+                  }
+                },
+                {
+                  "id": "ber-dispatch-3",
+                  "label": {
+                    "en": "BER · Dispatch 3",
+                    "de": "BER · Versand 3",
+                    "bg": "BER · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 834,
+                    "previous": 809
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ber-returns",
+              "label": {
+                "en": "BER · Returns",
+                "de": "BER · Retouren",
+                "bg": "BER · Връщания"
+              },
+              "children": [
+                {
+                  "id": "ber-returns-1",
+                  "label": {
+                    "en": "BER · Returns 1",
+                    "de": "BER · Retouren 1",
+                    "bg": "BER · Връщания 1"
+                  },
+                  "data": {
+                    "value": 907,
+                    "previous": 830
+                  }
+                },
+                {
+                  "id": "ber-returns-2",
+                  "label": {
+                    "en": "BER · Returns 2",
+                    "de": "BER · Retouren 2",
+                    "bg": "BER · Връщания 2"
+                  },
+                  "data": {
+                    "value": 990,
+                    "previous": 960
+                  }
+                },
+                {
+                  "id": "ber-returns-3",
+                  "label": {
+                    "en": "BER · Returns 3",
+                    "de": "BER · Retouren 3",
+                    "bg": "BER · Връщания 3"
+                  },
+                  "data": {
+                    "value": 1073,
+                    "previous": 1100
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mad",
+          "label": {
+            "en": "Madrid",
+            "de": "Madrid",
+            "bg": "Мадрид"
+          },
+          "children": [
+            {
+              "id": "mad-inbound",
+              "label": {
+                "en": "MAD · Inbound",
+                "de": "MAD · Wareneingang",
+                "bg": "MAD · Приемане"
+              },
+              "children": [
+                {
+                  "id": "mad-inbound-1",
+                  "label": {
+                    "en": "MAD · Inbound 1",
+                    "de": "MAD · Wareneingang 1",
+                    "bg": "MAD · Приемане 1"
+                  },
+                  "data": {
+                    "value": 567,
+                    "previous": 456
+                  }
+                },
+                {
+                  "id": "mad-inbound-2",
+                  "label": {
+                    "en": "MAD · Inbound 2",
+                    "de": "MAD · Wareneingang 2",
+                    "bg": "MAD · Приемане 2"
+                  },
+                  "data": {
+                    "value": 650,
+                    "previous": 559
+                  }
+                },
+                {
+                  "id": "mad-inbound-3",
+                  "label": {
+                    "en": "MAD · Inbound 3",
+                    "de": "MAD · Wareneingang 3",
+                    "bg": "MAD · Приемане 3"
+                  },
+                  "data": {
+                    "value": 733,
+                    "previous": 671
+                  }
+                }
+              ]
+            },
+            {
+              "id": "mad-sortation",
+              "label": {
+                "en": "MAD · Sortation",
+                "de": "MAD · Sortierung",
+                "bg": "MAD · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "mad-sortation-1",
+                  "label": {
+                    "en": "MAD · Sortation 1",
+                    "de": "MAD · Sortierung 1",
+                    "bg": "MAD · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 806,
+                    "previous": 693
+                  }
+                },
+                {
+                  "id": "mad-sortation-2",
+                  "label": {
+                    "en": "MAD · Sortation 2",
+                    "de": "MAD · Sortierung 2",
+                    "bg": "MAD · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 889,
+                    "previous": 813
+                  }
+                },
+                {
+                  "id": "mad-sortation-3",
+                  "label": {
+                    "en": "MAD · Sortation 3",
+                    "de": "MAD · Sortierung 3",
+                    "bg": "MAD · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 972,
+                    "previous": 943
+                  }
+                }
+              ]
+            },
+            {
+              "id": "mad-dispatch",
+              "label": {
+                "en": "MAD · Dispatch",
+                "de": "MAD · Versand",
+                "bg": "MAD · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "mad-dispatch-1",
+                  "label": {
+                    "en": "MAD · Dispatch 1",
+                    "de": "MAD · Versand 1",
+                    "bg": "MAD · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 1045,
+                    "previous": 956
+                  }
+                },
+                {
+                  "id": "mad-dispatch-2",
+                  "label": {
+                    "en": "MAD · Dispatch 2",
+                    "de": "MAD · Versand 2",
+                    "bg": "MAD · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 1128,
+                    "previous": 1094
+                  }
+                },
+                {
+                  "id": "mad-dispatch-3",
+                  "label": {
+                    "en": "MAD · Dispatch 3",
+                    "de": "MAD · Versand 3",
+                    "bg": "MAD · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 1211,
+                    "previous": 1241
+                  }
+                }
+              ]
+            },
+            {
+              "id": "mad-returns",
+              "label": {
+                "en": "MAD · Returns",
+                "de": "MAD · Retouren",
+                "bg": "MAD · Връщания"
+              },
+              "children": [
+                {
+                  "id": "mad-returns-1",
+                  "label": {
+                    "en": "MAD · Returns 1",
+                    "de": "MAD · Retouren 1",
+                    "bg": "MAD · Връщания 1"
+                  },
+                  "data": {
+                    "value": 1284,
+                    "previous": 1245
+                  }
+                },
+                {
+                  "id": "mad-returns-2",
+                  "label": {
+                    "en": "MAD · Returns 2",
+                    "de": "MAD · Retouren 2",
+                    "bg": "MAD · Връщания 2"
+                  },
+                  "data": {
+                    "value": 1367,
+                    "previous": 1401
+                  }
+                },
+                {
+                  "id": "mad-returns-3",
+                  "label": {
+                    "en": "MAD · Returns 3",
+                    "de": "MAD · Retouren 3",
+                    "bg": "MAD · Връщания 3"
+                  },
+                  "data": {
+                    "value": 1450,
+                    "previous": 1566
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sof",
+          "label": {
+            "en": "Sofia",
+            "de": "Sofia",
+            "bg": "София"
+          },
+          "children": [
+            {
+              "id": "sof-inbound",
+              "label": {
+                "en": "SOF · Inbound",
+                "de": "SOF · Wareneingang",
+                "bg": "SOF · Приемане"
+              },
+              "children": [
+                {
+                  "id": "sof-inbound-1",
+                  "label": {
+                    "en": "SOF · Inbound 1",
+                    "de": "SOF · Wareneingang 1",
+                    "bg": "SOF · Приемане 1"
+                  },
+                  "data": {
+                    "value": 944,
+                    "previous": 812
+                  }
+                },
+                {
+                  "id": "sof-inbound-2",
+                  "label": {
+                    "en": "SOF · Inbound 2",
+                    "de": "SOF · Wareneingang 2",
+                    "bg": "SOF · Приемане 2"
+                  },
+                  "data": {
+                    "value": 1027,
+                    "previous": 940
+                  }
+                },
+                {
+                  "id": "sof-inbound-3",
+                  "label": {
+                    "en": "SOF · Inbound 3",
+                    "de": "SOF · Wareneingang 3",
+                    "bg": "SOF · Приемане 3"
+                  },
+                  "data": {
+                    "value": 1110,
+                    "previous": 1077
+                  }
+                }
+              ]
+            },
+            {
+              "id": "sof-sortation",
+              "label": {
+                "en": "SOF · Sortation",
+                "de": "SOF · Sortierung",
+                "bg": "SOF · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "sof-sortation-1",
+                  "label": {
+                    "en": "SOF · Sortation 1",
+                    "de": "SOF · Sortierung 1",
+                    "bg": "SOF · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 1183,
+                    "previous": 1082
+                  }
+                },
+                {
+                  "id": "sof-sortation-2",
+                  "label": {
+                    "en": "SOF · Sortation 2",
+                    "de": "SOF · Sortierung 2",
+                    "bg": "SOF · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 1266,
+                    "previous": 1228
+                  }
+                },
+                {
+                  "id": "sof-sortation-3",
+                  "label": {
+                    "en": "SOF · Sortation 3",
+                    "de": "SOF · Sortierung 3",
+                    "bg": "SOF · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 1349,
+                    "previous": 1383
+                  }
+                }
+              ]
+            },
+            {
+              "id": "sof-dispatch",
+              "label": {
+                "en": "SOF · Dispatch",
+                "de": "SOF · Versand",
+                "bg": "SOF · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "sof-dispatch-1",
+                  "label": {
+                    "en": "SOF · Dispatch 1",
+                    "de": "SOF · Versand 1",
+                    "bg": "SOF · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 1422,
+                    "previous": 1379
+                  }
+                },
+                {
+                  "id": "sof-dispatch-2",
+                  "label": {
+                    "en": "SOF · Dispatch 2",
+                    "de": "SOF · Versand 2",
+                    "bg": "SOF · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 1505,
+                    "previous": 1543
+                  }
+                },
+                {
+                  "id": "sof-dispatch-3",
+                  "label": {
+                    "en": "SOF · Dispatch 3",
+                    "de": "SOF · Versand 3",
+                    "bg": "SOF · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 1588,
+                    "previous": 1715
+                  }
+                }
+              ]
+            },
+            {
+              "id": "sof-returns",
+              "label": {
+                "en": "SOF · Returns",
+                "de": "SOF · Retouren",
+                "bg": "SOF · Връщания"
+              },
+              "children": [
+                {
+                  "id": "sof-returns-1",
+                  "label": {
+                    "en": "SOF · Returns 1",
+                    "de": "SOF · Retouren 1",
+                    "bg": "SOF · Връщания 1"
+                  },
+                  "data": {
+                    "value": 1661,
+                    "previous": 1703
+                  }
+                },
+                {
+                  "id": "sof-returns-2",
+                  "label": {
+                    "en": "SOF · Returns 2",
+                    "de": "SOF · Retouren 2",
+                    "bg": "SOF · Връщания 2"
+                  },
+                  "data": {
+                    "value": 1744,
+                    "previous": 1884
+                  }
+                },
+                {
+                  "id": "sof-returns-3",
+                  "label": {
+                    "en": "SOF · Returns 3",
+                    "de": "SOF · Retouren 3",
+                    "bg": "SOF · Връщания 3"
+                  },
+                  "data": {
+                    "value": 1827,
+                    "previous": 2074
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ams",
+          "label": {
+            "en": "Amsterdam",
+            "de": "Amsterdam",
+            "bg": "Амстердам"
+          },
+          "children": [
+            {
+              "id": "ams-inbound",
+              "label": {
+                "en": "AMS · Inbound",
+                "de": "AMS · Wareneingang",
+                "bg": "AMS · Приемане"
+              },
+              "children": [
+                {
+                  "id": "ams-inbound-1",
+                  "label": {
+                    "en": "AMS · Inbound 1",
+                    "de": "AMS · Wareneingang 1",
+                    "bg": "AMS · Приемане 1"
+                  },
+                  "data": {
+                    "value": 1321,
+                    "previous": 1209
+                  }
+                },
+                {
+                  "id": "ams-inbound-2",
+                  "label": {
+                    "en": "AMS · Inbound 2",
+                    "de": "AMS · Wareneingang 2",
+                    "bg": "AMS · Приемане 2"
+                  },
+                  "data": {
+                    "value": 1404,
+                    "previous": 1362
+                  }
+                },
+                {
+                  "id": "ams-inbound-3",
+                  "label": {
+                    "en": "AMS · Inbound 3",
+                    "de": "AMS · Wareneingang 3",
+                    "bg": "AMS · Приемане 3"
+                  },
+                  "data": {
+                    "value": 1487,
+                    "previous": 1524
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ams-sortation",
+              "label": {
+                "en": "AMS · Sortation",
+                "de": "AMS · Sortierung",
+                "bg": "AMS · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "ams-sortation-1",
+                  "label": {
+                    "en": "AMS · Sortation 1",
+                    "de": "AMS · Sortierung 1",
+                    "bg": "AMS · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 1560,
+                    "previous": 1513
+                  }
+                },
+                {
+                  "id": "ams-sortation-2",
+                  "label": {
+                    "en": "AMS · Sortation 2",
+                    "de": "AMS · Sortierung 2",
+                    "bg": "AMS · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 1643,
+                    "previous": 1684
+                  }
+                },
+                {
+                  "id": "ams-sortation-3",
+                  "label": {
+                    "en": "AMS · Sortation 3",
+                    "de": "AMS · Sortierung 3",
+                    "bg": "AMS · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 1726,
+                    "previous": 1864
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ams-dispatch",
+              "label": {
+                "en": "AMS · Dispatch",
+                "de": "AMS · Versand",
+                "bg": "AMS · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "ams-dispatch-1",
+                  "label": {
+                    "en": "AMS · Dispatch 1",
+                    "de": "AMS · Versand 1",
+                    "bg": "AMS · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 1799,
+                    "previous": 1844
+                  }
+                },
+                {
+                  "id": "ams-dispatch-2",
+                  "label": {
+                    "en": "AMS · Dispatch 2",
+                    "de": "AMS · Versand 2",
+                    "bg": "AMS · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 1882,
+                    "previous": 2033
+                  }
+                },
+                {
+                  "id": "ams-dispatch-3",
+                  "label": {
+                    "en": "AMS · Dispatch 3",
+                    "de": "AMS · Versand 3",
+                    "bg": "AMS · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 1965,
+                    "previous": 2230
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ams-returns",
+              "label": {
+                "en": "AMS · Returns",
+                "de": "AMS · Retouren",
+                "bg": "AMS · Връщания"
+              },
+              "children": [
+                {
+                  "id": "ams-returns-1",
+                  "label": {
+                    "en": "AMS · Returns 1",
+                    "de": "AMS · Retouren 1",
+                    "bg": "AMS · Връщания 1"
+                  },
+                  "data": {
+                    "value": 2038,
+                    "previous": 2201
+                  }
+                },
+                {
+                  "id": "ams-returns-2",
+                  "label": {
+                    "en": "AMS · Returns 2",
+                    "de": "AMS · Retouren 2",
+                    "bg": "AMS · Връщания 2"
+                  },
+                  "data": {
+                    "value": 221,
+                    "previous": 251
+                  }
+                },
+                {
+                  "id": "ams-returns-3",
+                  "label": {
+                    "en": "AMS · Returns 3",
+                    "de": "AMS · Retouren 3",
+                    "bg": "AMS · Връщания 3"
+                  },
+                  "data": {
+                    "value": 304,
+                    "previous": 362
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "waw",
+          "label": {
+            "en": "Warsaw",
+            "de": "Warschau",
+            "bg": "Варшава"
+          },
+          "children": [
+            {
+              "id": "waw-inbound",
+              "label": {
+                "en": "WAW · Inbound",
+                "de": "WAW · Wareneingang",
+                "bg": "WAW · Приемане"
+              },
+              "children": [
+                {
+                  "id": "waw-inbound-1",
+                  "label": {
+                    "en": "WAW · Inbound 1",
+                    "de": "WAW · Wareneingang 1",
+                    "bg": "WAW · Приемане 1"
+                  },
+                  "data": {
+                    "value": 1698,
+                    "previous": 1647
+                  }
+                },
+                {
+                  "id": "waw-inbound-2",
+                  "label": {
+                    "en": "WAW · Inbound 2",
+                    "de": "WAW · Wareneingang 2",
+                    "bg": "WAW · Приемане 2"
+                  },
+                  "data": {
+                    "value": 1781,
+                    "previous": 1826
+                  }
+                },
+                {
+                  "id": "waw-inbound-3",
+                  "label": {
+                    "en": "WAW · Inbound 3",
+                    "de": "WAW · Wareneingang 3",
+                    "bg": "WAW · Приемане 3"
+                  },
+                  "data": {
+                    "value": 1864,
+                    "previous": 2013
+                  }
+                }
+              ]
+            },
+            {
+              "id": "waw-sortation",
+              "label": {
+                "en": "WAW · Sortation",
+                "de": "WAW · Sortierung",
+                "bg": "WAW · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "waw-sortation-1",
+                  "label": {
+                    "en": "WAW · Sortation 1",
+                    "de": "WAW · Sortierung 1",
+                    "bg": "WAW · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 1937,
+                    "previous": 1985
+                  }
+                },
+                {
+                  "id": "waw-sortation-2",
+                  "label": {
+                    "en": "WAW · Sortation 2",
+                    "de": "WAW · Sortierung 2",
+                    "bg": "WAW · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 2020,
+                    "previous": 2182
+                  }
+                },
+                {
+                  "id": "waw-sortation-3",
+                  "label": {
+                    "en": "WAW · Sortation 3",
+                    "de": "WAW · Sortierung 3",
+                    "bg": "WAW · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 203,
+                    "previous": 230
+                  }
+                }
+              ]
+            },
+            {
+              "id": "waw-dispatch",
+              "label": {
+                "en": "WAW · Dispatch",
+                "de": "WAW · Versand",
+                "bg": "WAW · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "waw-dispatch-1",
+                  "label": {
+                    "en": "WAW · Dispatch 1",
+                    "de": "WAW · Versand 1",
+                    "bg": "WAW · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 276,
+                    "previous": 298
+                  }
+                },
+                {
+                  "id": "waw-dispatch-2",
+                  "label": {
+                    "en": "WAW · Dispatch 2",
+                    "de": "WAW · Versand 2",
+                    "bg": "WAW · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 359,
+                    "previous": 407
+                  }
+                },
+                {
+                  "id": "waw-dispatch-3",
+                  "label": {
+                    "en": "WAW · Dispatch 3",
+                    "de": "WAW · Versand 3",
+                    "bg": "WAW · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 442,
+                    "previous": 526
+                  }
+                }
+              ]
+            },
+            {
+              "id": "waw-returns",
+              "label": {
+                "en": "WAW · Returns",
+                "de": "WAW · Retouren",
+                "bg": "WAW · Връщания"
+              },
+              "children": [
+                {
+                  "id": "waw-returns-1",
+                  "label": {
+                    "en": "WAW · Returns 1",
+                    "de": "WAW · Retouren 1",
+                    "bg": "WAW · Връщания 1"
+                  },
+                  "data": {
+                    "value": 515,
+                    "previous": 585
+                  }
+                },
+                {
+                  "id": "waw-returns-2",
+                  "label": {
+                    "en": "WAW · Returns 2",
+                    "de": "WAW · Retouren 2",
+                    "bg": "WAW · Връщания 2"
+                  },
+                  "data": {
+                    "value": 598,
+                    "previous": 712
+                  }
+                },
+                {
+                  "id": "waw-returns-3",
+                  "label": {
+                    "en": "WAW · Returns 3",
+                    "de": "WAW · Retouren 3",
+                    "bg": "WAW · Връщания 3"
+                  },
+                  "data": {
+                    "value": 681,
+                    "previous": 511
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "north-america",
+      "label": {
+        "en": "North America",
+        "de": "Nordamerika",
+        "bg": "Северна Америка"
+      },
+      "children": [
+        {
+          "id": "yyz",
+          "label": {
+            "en": "Toronto",
+            "de": "Toronto",
+            "bg": "Торонто"
+          },
+          "children": [
+            {
+              "id": "yyz-inbound",
+              "label": {
+                "en": "YYZ · Inbound",
+                "de": "YYZ · Wareneingang",
+                "bg": "YYZ · Приемане"
+              },
+              "children": [
+                {
+                  "id": "yyz-inbound-1",
+                  "label": {
+                    "en": "YYZ · Inbound 1",
+                    "de": "YYZ · Wareneingang 1",
+                    "bg": "YYZ · Приемане 1"
+                  },
+                  "data": {
+                    "value": 1007,
+                    "previous": 811
+                  }
+                },
+                {
+                  "id": "yyz-inbound-2",
+                  "label": {
+                    "en": "YYZ · Inbound 2",
+                    "de": "YYZ · Wareneingang 2",
+                    "bg": "YYZ · Приемане 2"
+                  },
+                  "data": {
+                    "value": 1090,
+                    "previous": 937
+                  }
+                },
+                {
+                  "id": "yyz-inbound-3",
+                  "label": {
+                    "en": "YYZ · Inbound 3",
+                    "de": "YYZ · Wareneingang 3",
+                    "bg": "YYZ · Приемане 3"
+                  },
+                  "data": {
+                    "value": 1173,
+                    "previous": 1073
+                  }
+                }
+              ]
+            },
+            {
+              "id": "yyz-sortation",
+              "label": {
+                "en": "YYZ · Sortation",
+                "de": "YYZ · Sortierung",
+                "bg": "YYZ · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "yyz-sortation-1",
+                  "label": {
+                    "en": "YYZ · Sortation 1",
+                    "de": "YYZ · Sortierung 1",
+                    "bg": "YYZ · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 1246,
+                    "previous": 1072
+                  }
+                },
+                {
+                  "id": "yyz-sortation-2",
+                  "label": {
+                    "en": "YYZ · Sortation 2",
+                    "de": "YYZ · Sortierung 2",
+                    "bg": "YYZ · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 1329,
+                    "previous": 1216
+                  }
+                },
+                {
+                  "id": "yyz-sortation-3",
+                  "label": {
+                    "en": "YYZ · Sortation 3",
+                    "de": "YYZ · Sortierung 3",
+                    "bg": "YYZ · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 1412,
+                    "previous": 1370
+                  }
+                }
+              ]
+            },
+            {
+              "id": "yyz-dispatch",
+              "label": {
+                "en": "YYZ · Dispatch",
+                "de": "YYZ · Versand",
+                "bg": "YYZ · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "yyz-dispatch-1",
+                  "label": {
+                    "en": "YYZ · Dispatch 1",
+                    "de": "YYZ · Versand 1",
+                    "bg": "YYZ · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 1485,
+                    "previous": 1359
+                  }
+                },
+                {
+                  "id": "yyz-dispatch-2",
+                  "label": {
+                    "en": "YYZ · Dispatch 2",
+                    "de": "YYZ · Versand 2",
+                    "bg": "YYZ · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 1568,
+                    "previous": 1521
+                  }
+                },
+                {
+                  "id": "yyz-dispatch-3",
+                  "label": {
+                    "en": "YYZ · Dispatch 3",
+                    "de": "YYZ · Versand 3",
+                    "bg": "YYZ · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 1651,
+                    "previous": 1692
+                  }
+                }
+              ]
+            },
+            {
+              "id": "yyz-returns",
+              "label": {
+                "en": "YYZ · Returns",
+                "de": "YYZ · Retouren",
+                "bg": "YYZ · Връщания"
+              },
+              "children": [
+                {
+                  "id": "yyz-returns-1",
+                  "label": {
+                    "en": "YYZ · Returns 1",
+                    "de": "YYZ · Retouren 1",
+                    "bg": "YYZ · Връщания 1"
+                  },
+                  "data": {
+                    "value": 1724,
+                    "previous": 1672
+                  }
+                },
+                {
+                  "id": "yyz-returns-2",
+                  "label": {
+                    "en": "YYZ · Returns 2",
+                    "de": "YYZ · Retouren 2",
+                    "bg": "YYZ · Връщания 2"
+                  },
+                  "data": {
+                    "value": 1807,
+                    "previous": 1852
+                  }
+                },
+                {
+                  "id": "yyz-returns-3",
+                  "label": {
+                    "en": "YYZ · Returns 3",
+                    "de": "YYZ · Retouren 3",
+                    "bg": "YYZ · Връщания 3"
+                  },
+                  "data": {
+                    "value": 1890,
+                    "previous": 2041
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ord",
+          "label": {
+            "en": "Chicago",
+            "de": "Chicago",
+            "bg": "Чикаго"
+          },
+          "children": [
+            {
+              "id": "ord-inbound",
+              "label": {
+                "en": "ORD · Inbound",
+                "de": "ORD · Wareneingang",
+                "bg": "ORD · Приемане"
+              },
+              "children": [
+                {
+                  "id": "ord-inbound-1",
+                  "label": {
+                    "en": "ORD · Inbound 1",
+                    "de": "ORD · Wareneingang 1",
+                    "bg": "ORD · Приемане 1"
+                  },
+                  "data": {
+                    "value": 1415,
+                    "previous": 1217
+                  }
+                },
+                {
+                  "id": "ord-inbound-2",
+                  "label": {
+                    "en": "ORD · Inbound 2",
+                    "de": "ORD · Wareneingang 2",
+                    "bg": "ORD · Приемане 2"
+                  },
+                  "data": {
+                    "value": 1498,
+                    "previous": 1371
+                  }
+                },
+                {
+                  "id": "ord-inbound-3",
+                  "label": {
+                    "en": "ORD · Inbound 3",
+                    "de": "ORD · Wareneingang 3",
+                    "bg": "ORD · Приемане 3"
+                  },
+                  "data": {
+                    "value": 1581,
+                    "previous": 1534
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ord-sortation",
+              "label": {
+                "en": "ORD · Sortation",
+                "de": "ORD · Sortierung",
+                "bg": "ORD · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "ord-sortation-1",
+                  "label": {
+                    "en": "ORD · Sortation 1",
+                    "de": "ORD · Sortierung 1",
+                    "bg": "ORD · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 1654,
+                    "previous": 1513
+                  }
+                },
+                {
+                  "id": "ord-sortation-2",
+                  "label": {
+                    "en": "ORD · Sortation 2",
+                    "de": "ORD · Sortierung 2",
+                    "bg": "ORD · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 1737,
+                    "previous": 1685
+                  }
+                },
+                {
+                  "id": "ord-sortation-3",
+                  "label": {
+                    "en": "ORD · Sortation 3",
+                    "de": "ORD · Sortierung 3",
+                    "bg": "ORD · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 1820,
+                    "previous": 1865
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ord-dispatch",
+              "label": {
+                "en": "ORD · Dispatch",
+                "de": "ORD · Versand",
+                "bg": "ORD · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "ord-dispatch-1",
+                  "label": {
+                    "en": "ORD · Dispatch 1",
+                    "de": "ORD · Versand 1",
+                    "bg": "ORD · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 1893,
+                    "previous": 1836
+                  }
+                },
+                {
+                  "id": "ord-dispatch-2",
+                  "label": {
+                    "en": "ORD · Dispatch 2",
+                    "de": "ORD · Versand 2",
+                    "bg": "ORD · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 1976,
+                    "previous": 2025
+                  }
+                },
+                {
+                  "id": "ord-dispatch-3",
+                  "label": {
+                    "en": "ORD · Dispatch 3",
+                    "de": "ORD · Versand 3",
+                    "bg": "ORD · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 2059,
+                    "previous": 2224
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ord-returns",
+              "label": {
+                "en": "ORD · Returns",
+                "de": "ORD · Retouren",
+                "bg": "ORD · Връщания"
+              },
+              "children": [
+                {
+                  "id": "ord-returns-1",
+                  "label": {
+                    "en": "ORD · Returns 1",
+                    "de": "ORD · Retouren 1",
+                    "bg": "ORD · Връщания 1"
+                  },
+                  "data": {
+                    "value": 232,
+                    "previous": 238
+                  }
+                },
+                {
+                  "id": "ord-returns-2",
+                  "label": {
+                    "en": "ORD · Returns 2",
+                    "de": "ORD · Retouren 2",
+                    "bg": "ORD · Връщания 2"
+                  },
+                  "data": {
+                    "value": 315,
+                    "previous": 340
+                  }
+                },
+                {
+                  "id": "ord-returns-3",
+                  "label": {
+                    "en": "ORD · Returns 3",
+                    "de": "ORD · Retouren 3",
+                    "bg": "ORD · Връщания 3"
+                  },
+                  "data": {
+                    "value": 398,
+                    "previous": 452
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lax",
+          "label": {
+            "en": "Los Angeles",
+            "de": "Los Angeles",
+            "bg": "Лос Анджелис"
+          },
+          "children": [
+            {
+              "id": "lax-inbound",
+              "label": {
+                "en": "LAX · Inbound",
+                "de": "LAX · Wareneingang",
+                "bg": "LAX · Приемане"
+              },
+              "children": [
+                {
+                  "id": "lax-inbound-1",
+                  "label": {
+                    "en": "LAX · Inbound 1",
+                    "de": "LAX · Wareneingang 1",
+                    "bg": "LAX · Приемане 1"
+                  },
+                  "data": {
+                    "value": 1823,
+                    "previous": 1668
+                  }
+                },
+                {
+                  "id": "lax-inbound-2",
+                  "label": {
+                    "en": "LAX · Inbound 2",
+                    "de": "LAX · Wareneingang 2",
+                    "bg": "LAX · Приемане 2"
+                  },
+                  "data": {
+                    "value": 1906,
+                    "previous": 1849
+                  }
+                },
+                {
+                  "id": "lax-inbound-3",
+                  "label": {
+                    "en": "LAX · Inbound 3",
+                    "de": "LAX · Wareneingang 3",
+                    "bg": "LAX · Приемане 3"
+                  },
+                  "data": {
+                    "value": 1989,
+                    "previous": 2039
+                  }
+                }
+              ]
+            },
+            {
+              "id": "lax-sortation",
+              "label": {
+                "en": "LAX · Sortation",
+                "de": "LAX · Sortierung",
+                "bg": "LAX · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "lax-sortation-1",
+                  "label": {
+                    "en": "LAX · Sortation 1",
+                    "de": "LAX · Sortierung 1",
+                    "bg": "LAX · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 2062,
+                    "previous": 2000
+                  }
+                },
+                {
+                  "id": "lax-sortation-2",
+                  "label": {
+                    "en": "LAX · Sortation 2",
+                    "de": "LAX · Sortierung 2",
+                    "bg": "LAX · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 245,
+                    "previous": 251
+                  }
+                },
+                {
+                  "id": "lax-sortation-3",
+                  "label": {
+                    "en": "LAX · Sortation 3",
+                    "de": "LAX · Sortierung 3",
+                    "bg": "LAX · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 328,
+                    "previous": 354
+                  }
+                }
+              ]
+            },
+            {
+              "id": "lax-dispatch",
+              "label": {
+                "en": "LAX · Dispatch",
+                "de": "LAX · Versand",
+                "bg": "LAX · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "lax-dispatch-1",
+                  "label": {
+                    "en": "LAX · Dispatch 1",
+                    "de": "LAX · Versand 1",
+                    "bg": "LAX · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 401,
+                    "previous": 411
+                  }
+                },
+                {
+                  "id": "lax-dispatch-2",
+                  "label": {
+                    "en": "LAX · Dispatch 2",
+                    "de": "LAX · Versand 2",
+                    "bg": "LAX · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 484,
+                    "previous": 523
+                  }
+                },
+                {
+                  "id": "lax-dispatch-3",
+                  "label": {
+                    "en": "LAX · Dispatch 3",
+                    "de": "LAX · Versand 3",
+                    "bg": "LAX · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 567,
+                    "previous": 644
+                  }
+                }
+              ]
+            },
+            {
+              "id": "lax-returns",
+              "label": {
+                "en": "LAX · Returns",
+                "de": "LAX · Retouren",
+                "bg": "LAX · Връщания"
+              },
+              "children": [
+                {
+                  "id": "lax-returns-1",
+                  "label": {
+                    "en": "LAX · Returns 1",
+                    "de": "LAX · Retouren 1",
+                    "bg": "LAX · Връщания 1"
+                  },
+                  "data": {
+                    "value": 640,
+                    "previous": 691
+                  }
+                },
+                {
+                  "id": "lax-returns-2",
+                  "label": {
+                    "en": "LAX · Returns 2",
+                    "de": "LAX · Retouren 2",
+                    "bg": "LAX · Връщания 2"
+                  },
+                  "data": {
+                    "value": 723,
+                    "previous": 821
+                  }
+                },
+                {
+                  "id": "lax-returns-3",
+                  "label": {
+                    "en": "LAX · Returns 3",
+                    "de": "LAX · Retouren 3",
+                    "bg": "LAX · Връщания 3"
+                  },
+                  "data": {
+                    "value": 806,
+                    "previous": 959
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mex",
+          "label": {
+            "en": "Mexico City",
+            "de": "Mexiko-Stadt",
+            "bg": "Мексико Сити"
+          },
+          "children": [
+            {
+              "id": "mex-inbound",
+              "label": {
+                "en": "MEX · Inbound",
+                "de": "MEX · Wareneingang",
+                "bg": "MEX · Приемане"
+              },
+              "children": [
+                {
+                  "id": "mex-inbound-1",
+                  "label": {
+                    "en": "MEX · Inbound 1",
+                    "de": "MEX · Wareneingang 1",
+                    "bg": "MEX · Приемане 1"
+                  },
+                  "data": {
+                    "value": 331,
+                    "previous": 321
+                  }
+                },
+                {
+                  "id": "mex-inbound-2",
+                  "label": {
+                    "en": "MEX · Inbound 2",
+                    "de": "MEX · Wareneingang 2",
+                    "bg": "MEX · Приемане 2"
+                  },
+                  "data": {
+                    "value": 414,
+                    "previous": 424
+                  }
+                },
+                {
+                  "id": "mex-inbound-3",
+                  "label": {
+                    "en": "MEX · Inbound 3",
+                    "de": "MEX · Wareneingang 3",
+                    "bg": "MEX · Приемане 3"
+                  },
+                  "data": {
+                    "value": 497,
+                    "previous": 537
+                  }
+                }
+              ]
+            },
+            {
+              "id": "mex-sortation",
+              "label": {
+                "en": "MEX · Sortation",
+                "de": "MEX · Sortierung",
+                "bg": "MEX · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "mex-sortation-1",
+                  "label": {
+                    "en": "MEX · Sortation 1",
+                    "de": "MEX · Sortierung 1",
+                    "bg": "MEX · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 570,
+                    "previous": 584
+                  }
+                },
+                {
+                  "id": "mex-sortation-2",
+                  "label": {
+                    "en": "MEX · Sortation 2",
+                    "de": "MEX · Sortierung 2",
+                    "bg": "MEX · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 653,
+                    "previous": 705
+                  }
+                },
+                {
+                  "id": "mex-sortation-3",
+                  "label": {
+                    "en": "MEX · Sortation 3",
+                    "de": "MEX · Sortierung 3",
+                    "bg": "MEX · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 736,
+                    "previous": 835
+                  }
+                }
+              ]
+            },
+            {
+              "id": "mex-dispatch",
+              "label": {
+                "en": "MEX · Dispatch",
+                "de": "MEX · Versand",
+                "bg": "MEX · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "mex-dispatch-1",
+                  "label": {
+                    "en": "MEX · Dispatch 1",
+                    "de": "MEX · Versand 1",
+                    "bg": "MEX · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 809,
+                    "previous": 874
+                  }
+                },
+                {
+                  "id": "mex-dispatch-2",
+                  "label": {
+                    "en": "MEX · Dispatch 2",
+                    "de": "MEX · Versand 2",
+                    "bg": "MEX · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 892,
+                    "previous": 1012
+                  }
+                },
+                {
+                  "id": "mex-dispatch-3",
+                  "label": {
+                    "en": "MEX · Dispatch 3",
+                    "de": "MEX · Versand 3",
+                    "bg": "MEX · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 975,
+                    "previous": 1160
+                  }
+                }
+              ]
+            },
+            {
+              "id": "mex-returns",
+              "label": {
+                "en": "MEX · Returns",
+                "de": "MEX · Retouren",
+                "bg": "MEX · Връщания"
+              },
+              "children": [
+                {
+                  "id": "mex-returns-1",
+                  "label": {
+                    "en": "MEX · Returns 1",
+                    "de": "MEX · Retouren 1",
+                    "bg": "MEX · Връщания 1"
+                  },
+                  "data": {
+                    "value": 1048,
+                    "previous": 1189
+                  }
+                },
+                {
+                  "id": "mex-returns-2",
+                  "label": {
+                    "en": "MEX · Returns 2",
+                    "de": "MEX · Retouren 2",
+                    "bg": "MEX · Връщания 2"
+                  },
+                  "data": {
+                    "value": 1131,
+                    "previous": 1346
+                  }
+                },
+                {
+                  "id": "mex-returns-3",
+                  "label": {
+                    "en": "MEX · Returns 3",
+                    "de": "MEX · Retouren 3",
+                    "bg": "MEX · Връщания 3"
+                  },
+                  "data": {
+                    "value": 1214,
+                    "previous": 911
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "yvr",
+          "label": {
+            "en": "Vancouver",
+            "de": "Vancouver",
+            "bg": "Ванкувър"
+          },
+          "children": [
+            {
+              "id": "yvr-inbound",
+              "label": {
+                "en": "YVR · Inbound",
+                "de": "YVR · Wareneingang",
+                "bg": "YVR · Приемане"
+              },
+              "children": [
+                {
+                  "id": "yvr-inbound-1",
+                  "label": {
+                    "en": "YVR · Inbound 1",
+                    "de": "YVR · Wareneingang 1",
+                    "bg": "YVR · Приемане 1"
+                  },
+                  "data": {
+                    "value": 739,
+                    "previous": 757
+                  }
+                },
+                {
+                  "id": "yvr-inbound-2",
+                  "label": {
+                    "en": "YVR · Inbound 2",
+                    "de": "YVR · Wareneingang 2",
+                    "bg": "YVR · Приемане 2"
+                  },
+                  "data": {
+                    "value": 822,
+                    "previous": 888
+                  }
+                },
+                {
+                  "id": "yvr-inbound-3",
+                  "label": {
+                    "en": "YVR · Inbound 3",
+                    "de": "YVR · Wareneingang 3",
+                    "bg": "YVR · Приемане 3"
+                  },
+                  "data": {
+                    "value": 905,
+                    "previous": 1027
+                  }
+                }
+              ]
+            },
+            {
+              "id": "yvr-sortation",
+              "label": {
+                "en": "YVR · Sortation",
+                "de": "YVR · Sortierung",
+                "bg": "YVR · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "yvr-sortation-1",
+                  "label": {
+                    "en": "YVR · Sortation 1",
+                    "de": "YVR · Sortierung 1",
+                    "bg": "YVR · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 978,
+                    "previous": 1056
+                  }
+                },
+                {
+                  "id": "yvr-sortation-2",
+                  "label": {
+                    "en": "YVR · Sortation 2",
+                    "de": "YVR · Sortierung 2",
+                    "bg": "YVR · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 1061,
+                    "previous": 1204
+                  }
+                },
+                {
+                  "id": "yvr-sortation-3",
+                  "label": {
+                    "en": "YVR · Sortation 3",
+                    "de": "YVR · Sortierung 3",
+                    "bg": "YVR · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 1144,
+                    "previous": 1361
+                  }
+                }
+              ]
+            },
+            {
+              "id": "yvr-dispatch",
+              "label": {
+                "en": "YVR · Dispatch",
+                "de": "YVR · Versand",
+                "bg": "YVR · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "yvr-dispatch-1",
+                  "label": {
+                    "en": "YVR · Dispatch 1",
+                    "de": "YVR · Versand 1",
+                    "bg": "YVR · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 1217,
+                    "previous": 1381
+                  }
+                },
+                {
+                  "id": "yvr-dispatch-2",
+                  "label": {
+                    "en": "YVR · Dispatch 2",
+                    "de": "YVR · Versand 2",
+                    "bg": "YVR · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 1300,
+                    "previous": 1547
+                  }
+                },
+                {
+                  "id": "yvr-dispatch-3",
+                  "label": {
+                    "en": "YVR · Dispatch 3",
+                    "de": "YVR · Versand 3",
+                    "bg": "YVR · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 1383,
+                    "previous": 1037
+                  }
+                }
+              ]
+            },
+            {
+              "id": "yvr-returns",
+              "label": {
+                "en": "YVR · Returns",
+                "de": "YVR · Retouren",
+                "bg": "YVR · Връщания"
+              },
+              "children": [
+                {
+                  "id": "yvr-returns-1",
+                  "label": {
+                    "en": "YVR · Returns 1",
+                    "de": "YVR · Retouren 1",
+                    "bg": "YVR · Връщания 1"
+                  },
+                  "data": {
+                    "value": 1456,
+                    "previous": 1733
+                  }
+                },
+                {
+                  "id": "yvr-returns-2",
+                  "label": {
+                    "en": "YVR · Returns 2",
+                    "de": "YVR · Retouren 2",
+                    "bg": "YVR · Връщания 2"
+                  },
+                  "data": {
+                    "value": 1539,
+                    "previous": 1154
+                  }
+                },
+                {
+                  "id": "yvr-returns-3",
+                  "label": {
+                    "en": "YVR · Returns 3",
+                    "de": "YVR · Retouren 3",
+                    "bg": "YVR · Връщания 3"
+                  },
+                  "data": {
+                    "value": 1622,
+                    "previous": 1306
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "south-america",
+      "label": {
+        "en": "South America",
+        "de": "Südamerika",
+        "bg": "Южна Америка"
+      },
+      "children": [
+        {
+          "id": "gru",
+          "label": {
+            "en": "São Paulo",
+            "de": "São Paulo",
+            "bg": "Сао Пауло"
+          },
+          "children": [
+            {
+              "id": "gru-inbound",
+              "label": {
+                "en": "GRU · Inbound",
+                "de": "GRU · Wareneingang",
+                "bg": "GRU · Приемане"
+              },
+              "children": [
+                {
+                  "id": "gru-inbound-1",
+                  "label": {
+                    "en": "GRU · Inbound 1",
+                    "de": "GRU · Wareneingang 1",
+                    "bg": "GRU · Приемане 1"
+                  },
+                  "data": {
+                    "value": 1824,
+                    "previous": 1569
+                  }
+                },
+                {
+                  "id": "gru-inbound-2",
+                  "label": {
+                    "en": "GRU · Inbound 2",
+                    "de": "GRU · Wareneingang 2",
+                    "bg": "GRU · Приемане 2"
+                  },
+                  "data": {
+                    "value": 1907,
+                    "previous": 1745
+                  }
+                },
+                {
+                  "id": "gru-inbound-3",
+                  "label": {
+                    "en": "GRU · Inbound 3",
+                    "de": "GRU · Wareneingang 3",
+                    "bg": "GRU · Приемане 3"
+                  },
+                  "data": {
+                    "value": 1990,
+                    "previous": 1930
+                  }
+                }
+              ]
+            },
+            {
+              "id": "gru-sortation",
+              "label": {
+                "en": "GRU · Sortation",
+                "de": "GRU · Sortierung",
+                "bg": "GRU · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "gru-sortation-1",
+                  "label": {
+                    "en": "GRU · Sortation 1",
+                    "de": "GRU · Sortierung 1",
+                    "bg": "GRU · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 2063,
+                    "previous": 1888
+                  }
+                },
+                {
+                  "id": "gru-sortation-2",
+                  "label": {
+                    "en": "GRU · Sortation 2",
+                    "de": "GRU · Sortierung 2",
+                    "bg": "GRU · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 246,
+                    "previous": 239
+                  }
+                },
+                {
+                  "id": "gru-sortation-3",
+                  "label": {
+                    "en": "GRU · Sortation 3",
+                    "de": "GRU · Sortierung 3",
+                    "bg": "GRU · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 329,
+                    "previous": 337
+                  }
+                }
+              ]
+            },
+            {
+              "id": "gru-dispatch",
+              "label": {
+                "en": "GRU · Dispatch",
+                "de": "GRU · Versand",
+                "bg": "GRU · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "gru-dispatch-1",
+                  "label": {
+                    "en": "GRU · Dispatch 1",
+                    "de": "GRU · Versand 1",
+                    "bg": "GRU · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 402,
+                    "previous": 390
+                  }
+                },
+                {
+                  "id": "gru-dispatch-2",
+                  "label": {
+                    "en": "GRU · Dispatch 2",
+                    "de": "GRU · Versand 2",
+                    "bg": "GRU · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 485,
+                    "previous": 497
+                  }
+                },
+                {
+                  "id": "gru-dispatch-3",
+                  "label": {
+                    "en": "GRU · Dispatch 3",
+                    "de": "GRU · Versand 3",
+                    "bg": "GRU · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 568,
+                    "previous": 613
+                  }
+                }
+              ]
+            },
+            {
+              "id": "gru-returns",
+              "label": {
+                "en": "GRU · Returns",
+                "de": "GRU · Retouren",
+                "bg": "GRU · Връщания"
+              },
+              "children": [
+                {
+                  "id": "gru-returns-1",
+                  "label": {
+                    "en": "GRU · Returns 1",
+                    "de": "GRU · Retouren 1",
+                    "bg": "GRU · Връщания 1"
+                  },
+                  "data": {
+                    "value": 641,
+                    "previous": 657
+                  }
+                },
+                {
+                  "id": "gru-returns-2",
+                  "label": {
+                    "en": "GRU · Returns 2",
+                    "de": "GRU · Retouren 2",
+                    "bg": "GRU · Връщания 2"
+                  },
+                  "data": {
+                    "value": 724,
+                    "previous": 782
+                  }
+                },
+                {
+                  "id": "gru-returns-3",
+                  "label": {
+                    "en": "GRU · Returns 3",
+                    "de": "GRU · Retouren 3",
+                    "bg": "GRU · Връщания 3"
+                  },
+                  "data": {
+                    "value": 807,
+                    "previous": 916
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eze",
+          "label": {
+            "en": "Buenos Aires",
+            "de": "Buenos Aires",
+            "bg": "Буенос Айрес"
+          },
+          "children": [
+            {
+              "id": "eze-inbound",
+              "label": {
+                "en": "EZE · Inbound",
+                "de": "EZE · Wareneingang",
+                "bg": "EZE · Приемане"
+              },
+              "children": [
+                {
+                  "id": "eze-inbound-1",
+                  "label": {
+                    "en": "EZE · Inbound 1",
+                    "de": "EZE · Wareneingang 1",
+                    "bg": "EZE · Приемане 1"
+                  },
+                  "data": {
+                    "value": 363,
+                    "previous": 332
+                  }
+                },
+                {
+                  "id": "eze-inbound-2",
+                  "label": {
+                    "en": "EZE · Inbound 2",
+                    "de": "EZE · Wareneingang 2",
+                    "bg": "EZE · Приемане 2"
+                  },
+                  "data": {
+                    "value": 446,
+                    "previous": 433
+                  }
+                },
+                {
+                  "id": "eze-inbound-3",
+                  "label": {
+                    "en": "EZE · Inbound 3",
+                    "de": "EZE · Wareneingang 3",
+                    "bg": "EZE · Приемане 3"
+                  },
+                  "data": {
+                    "value": 529,
+                    "previous": 542
+                  }
+                }
+              ]
+            },
+            {
+              "id": "eze-sortation",
+              "label": {
+                "en": "EZE · Sortation",
+                "de": "EZE · Sortierung",
+                "bg": "EZE · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "eze-sortation-1",
+                  "label": {
+                    "en": "EZE · Sortation 1",
+                    "de": "EZE · Sortierung 1",
+                    "bg": "EZE · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 602,
+                    "previous": 584
+                  }
+                },
+                {
+                  "id": "eze-sortation-2",
+                  "label": {
+                    "en": "EZE · Sortation 2",
+                    "de": "EZE · Sortierung 2",
+                    "bg": "EZE · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 685,
+                    "previous": 702
+                  }
+                },
+                {
+                  "id": "eze-sortation-3",
+                  "label": {
+                    "en": "EZE · Sortation 3",
+                    "de": "EZE · Sortierung 3",
+                    "bg": "EZE · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 768,
+                    "previous": 829
+                  }
+                }
+              ]
+            },
+            {
+              "id": "eze-dispatch",
+              "label": {
+                "en": "EZE · Dispatch",
+                "de": "EZE · Versand",
+                "bg": "EZE · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "eze-dispatch-1",
+                  "label": {
+                    "en": "EZE · Dispatch 1",
+                    "de": "EZE · Versand 1",
+                    "bg": "EZE · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 841,
+                    "previous": 862
+                  }
+                },
+                {
+                  "id": "eze-dispatch-2",
+                  "label": {
+                    "en": "EZE · Dispatch 2",
+                    "de": "EZE · Versand 2",
+                    "bg": "EZE · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 924,
+                    "previous": 998
+                  }
+                },
+                {
+                  "id": "eze-dispatch-3",
+                  "label": {
+                    "en": "EZE · Dispatch 3",
+                    "de": "EZE · Versand 3",
+                    "bg": "EZE · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 1007,
+                    "previous": 1143
+                  }
+                }
+              ]
+            },
+            {
+              "id": "eze-returns",
+              "label": {
+                "en": "EZE · Returns",
+                "de": "EZE · Retouren",
+                "bg": "EZE · Връщания"
+              },
+              "children": [
+                {
+                  "id": "eze-returns-1",
+                  "label": {
+                    "en": "EZE · Returns 1",
+                    "de": "EZE · Retouren 1",
+                    "bg": "EZE · Връщания 1"
+                  },
+                  "data": {
+                    "value": 1080,
+                    "previous": 1166
+                  }
+                },
+                {
+                  "id": "eze-returns-2",
+                  "label": {
+                    "en": "EZE · Returns 2",
+                    "de": "EZE · Retouren 2",
+                    "bg": "EZE · Връщания 2"
+                  },
+                  "data": {
+                    "value": 1163,
+                    "previous": 1320
+                  }
+                },
+                {
+                  "id": "eze-returns-3",
+                  "label": {
+                    "en": "EZE · Returns 3",
+                    "de": "EZE · Retouren 3",
+                    "bg": "EZE · Връщания 3"
+                  },
+                  "data": {
+                    "value": 1246,
+                    "previous": 1483
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "scl",
+          "label": {
+            "en": "Santiago",
+            "de": "Santiago",
+            "bg": "Сантяго"
+          },
+          "children": [
+            {
+              "id": "scl-inbound",
+              "label": {
+                "en": "SCL · Inbound",
+                "de": "SCL · Wareneingang",
+                "bg": "SCL · Приемане"
+              },
+              "children": [
+                {
+                  "id": "scl-inbound-1",
+                  "label": {
+                    "en": "SCL · Inbound 1",
+                    "de": "SCL · Wareneingang 1",
+                    "bg": "SCL · Приемане 1"
+                  },
+                  "data": {
+                    "value": 802,
+                    "previous": 778
+                  }
+                },
+                {
+                  "id": "scl-inbound-2",
+                  "label": {
+                    "en": "SCL · Inbound 2",
+                    "de": "SCL · Wareneingang 2",
+                    "bg": "SCL · Приемане 2"
+                  },
+                  "data": {
+                    "value": 885,
+                    "previous": 907
+                  }
+                },
+                {
+                  "id": "scl-inbound-3",
+                  "label": {
+                    "en": "SCL · Inbound 3",
+                    "de": "SCL · Wareneingang 3",
+                    "bg": "SCL · Приемане 3"
+                  },
+                  "data": {
+                    "value": 968,
+                    "previous": 1045
+                  }
+                }
+              ]
+            },
+            {
+              "id": "scl-sortation",
+              "label": {
+                "en": "SCL · Sortation",
+                "de": "SCL · Sortierung",
+                "bg": "SCL · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "scl-sortation-1",
+                  "label": {
+                    "en": "SCL · Sortation 1",
+                    "de": "SCL · Sortierung 1",
+                    "bg": "SCL · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 1041,
+                    "previous": 1067
+                  }
+                },
+                {
+                  "id": "scl-sortation-2",
+                  "label": {
+                    "en": "SCL · Sortation 2",
+                    "de": "SCL · Sortierung 2",
+                    "bg": "SCL · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 1124,
+                    "previous": 1214
+                  }
+                },
+                {
+                  "id": "scl-sortation-3",
+                  "label": {
+                    "en": "SCL · Sortation 3",
+                    "de": "SCL · Sortierung 3",
+                    "bg": "SCL · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 1207,
+                    "previous": 1370
+                  }
+                }
+              ]
+            },
+            {
+              "id": "scl-dispatch",
+              "label": {
+                "en": "SCL · Dispatch",
+                "de": "SCL · Versand",
+                "bg": "SCL · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "scl-dispatch-1",
+                  "label": {
+                    "en": "SCL · Dispatch 1",
+                    "de": "SCL · Versand 1",
+                    "bg": "SCL · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 1280,
+                    "previous": 1382
+                  }
+                },
+                {
+                  "id": "scl-dispatch-2",
+                  "label": {
+                    "en": "SCL · Dispatch 2",
+                    "de": "SCL · Versand 2",
+                    "bg": "SCL · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 1363,
+                    "previous": 1547
+                  }
+                },
+                {
+                  "id": "scl-dispatch-3",
+                  "label": {
+                    "en": "SCL · Dispatch 3",
+                    "de": "SCL · Versand 3",
+                    "bg": "SCL · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 1446,
+                    "previous": 1721
+                  }
+                }
+              ]
+            },
+            {
+              "id": "scl-returns",
+              "label": {
+                "en": "SCL · Returns",
+                "de": "SCL · Retouren",
+                "bg": "SCL · Връщания"
+              },
+              "children": [
+                {
+                  "id": "scl-returns-1",
+                  "label": {
+                    "en": "SCL · Returns 1",
+                    "de": "SCL · Retouren 1",
+                    "bg": "SCL · Връщания 1"
+                  },
+                  "data": {
+                    "value": 1519,
+                    "previous": 1724
+                  }
+                },
+                {
+                  "id": "scl-returns-2",
+                  "label": {
+                    "en": "SCL · Returns 2",
+                    "de": "SCL · Retouren 2",
+                    "bg": "SCL · Връщания 2"
+                  },
+                  "data": {
+                    "value": 1602,
+                    "previous": 1906
+                  }
+                },
+                {
+                  "id": "scl-returns-3",
+                  "label": {
+                    "en": "SCL · Returns 3",
+                    "de": "SCL · Retouren 3",
+                    "bg": "SCL · Връщания 3"
+                  },
+                  "data": {
+                    "value": 1685,
+                    "previous": 1264
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bog",
+          "label": {
+            "en": "Bogotá",
+            "de": "Bogotá",
+            "bg": "Богота"
+          },
+          "children": [
+            {
+              "id": "bog-inbound",
+              "label": {
+                "en": "BOG · Inbound",
+                "de": "BOG · Wareneingang",
+                "bg": "BOG · Приемане"
+              },
+              "children": [
+                {
+                  "id": "bog-inbound-1",
+                  "label": {
+                    "en": "BOG · Inbound 1",
+                    "de": "BOG · Wareneingang 1",
+                    "bg": "BOG · Приемане 1"
+                  },
+                  "data": {
+                    "value": 1241,
+                    "previous": 1272
+                  }
+                },
+                {
+                  "id": "bog-inbound-2",
+                  "label": {
+                    "en": "BOG · Inbound 2",
+                    "de": "BOG · Wareneingang 2",
+                    "bg": "BOG · Приемане 2"
+                  },
+                  "data": {
+                    "value": 1324,
+                    "previous": 1430
+                  }
+                },
+                {
+                  "id": "bog-inbound-3",
+                  "label": {
+                    "en": "BOG · Inbound 3",
+                    "de": "BOG · Wareneingang 3",
+                    "bg": "BOG · Приемане 3"
+                  },
+                  "data": {
+                    "value": 1407,
+                    "previous": 1597
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bog-sortation",
+              "label": {
+                "en": "BOG · Sortation",
+                "de": "BOG · Sortierung",
+                "bg": "BOG · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "bog-sortation-1",
+                  "label": {
+                    "en": "BOG · Sortation 1",
+                    "de": "BOG · Sortierung 1",
+                    "bg": "BOG · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 1480,
+                    "previous": 1598
+                  }
+                },
+                {
+                  "id": "bog-sortation-2",
+                  "label": {
+                    "en": "BOG · Sortation 2",
+                    "de": "BOG · Sortierung 2",
+                    "bg": "BOG · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 1563,
+                    "previous": 1774
+                  }
+                },
+                {
+                  "id": "bog-sortation-3",
+                  "label": {
+                    "en": "BOG · Sortation 3",
+                    "de": "BOG · Sortierung 3",
+                    "bg": "BOG · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 1646,
+                    "previous": 1959
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bog-dispatch",
+              "label": {
+                "en": "BOG · Dispatch",
+                "de": "BOG · Versand",
+                "bg": "BOG · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "bog-dispatch-1",
+                  "label": {
+                    "en": "BOG · Dispatch 1",
+                    "de": "BOG · Versand 1",
+                    "bg": "BOG · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 1719,
+                    "previous": 1951
+                  }
+                },
+                {
+                  "id": "bog-dispatch-2",
+                  "label": {
+                    "en": "BOG · Dispatch 2",
+                    "de": "BOG · Versand 2",
+                    "bg": "BOG · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 1802,
+                    "previous": 2144
+                  }
+                },
+                {
+                  "id": "bog-dispatch-3",
+                  "label": {
+                    "en": "BOG · Dispatch 3",
+                    "de": "BOG · Versand 3",
+                    "bg": "BOG · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 1885,
+                    "previous": 1414
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bog-returns",
+              "label": {
+                "en": "BOG · Returns",
+                "de": "BOG · Retouren",
+                "bg": "BOG · Връщания"
+              },
+              "children": [
+                {
+                  "id": "bog-returns-1",
+                  "label": {
+                    "en": "BOG · Returns 1",
+                    "de": "BOG · Retouren 1",
+                    "bg": "BOG · Връщания 1"
+                  },
+                  "data": {
+                    "value": 1958,
+                    "previous": 2330
+                  }
+                },
+                {
+                  "id": "bog-returns-2",
+                  "label": {
+                    "en": "BOG · Returns 2",
+                    "de": "BOG · Retouren 2",
+                    "bg": "BOG · Връщания 2"
+                  },
+                  "data": {
+                    "value": 2041,
+                    "previous": 1531
+                  }
+                },
+                {
+                  "id": "bog-returns-3",
+                  "label": {
+                    "en": "BOG · Returns 3",
+                    "de": "BOG · Retouren 3",
+                    "bg": "BOG · Връщания 3"
+                  },
+                  "data": {
+                    "value": 224,
+                    "previous": 180
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lim",
+          "label": {
+            "en": "Lima",
+            "de": "Lima",
+            "bg": "Лима"
+          },
+          "children": [
+            {
+              "id": "lim-inbound",
+              "label": {
+                "en": "LIM · Inbound",
+                "de": "LIM · Wareneingang",
+                "bg": "LIM · Приемане"
+              },
+              "children": [
+                {
+                  "id": "lim-inbound-1",
+                  "label": {
+                    "en": "LIM · Inbound 1",
+                    "de": "LIM · Wareneingang 1",
+                    "bg": "LIM · Приемане 1"
+                  },
+                  "data": {
+                    "value": 1680,
+                    "previous": 1814
+                  }
+                },
+                {
+                  "id": "lim-inbound-2",
+                  "label": {
+                    "en": "LIM · Inbound 2",
+                    "de": "LIM · Wareneingang 2",
+                    "bg": "LIM · Приемане 2"
+                  },
+                  "data": {
+                    "value": 1763,
+                    "previous": 2001
+                  }
+                },
+                {
+                  "id": "lim-inbound-3",
+                  "label": {
+                    "en": "LIM · Inbound 3",
+                    "de": "LIM · Wareneingang 3",
+                    "bg": "LIM · Приемане 3"
+                  },
+                  "data": {
+                    "value": 1846,
+                    "previous": 2197
+                  }
+                }
+              ]
+            },
+            {
+              "id": "lim-sortation",
+              "label": {
+                "en": "LIM · Sortation",
+                "de": "LIM · Sortierung",
+                "bg": "LIM · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "lim-sortation-1",
+                  "label": {
+                    "en": "LIM · Sortation 1",
+                    "de": "LIM · Sortierung 1",
+                    "bg": "LIM · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 1919,
+                    "previous": 2178
+                  }
+                },
+                {
+                  "id": "lim-sortation-2",
+                  "label": {
+                    "en": "LIM · Sortation 2",
+                    "de": "LIM · Sortierung 2",
+                    "bg": "LIM · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 2002,
+                    "previous": 2382
+                  }
+                },
+                {
+                  "id": "lim-sortation-3",
+                  "label": {
+                    "en": "LIM · Sortation 3",
+                    "de": "LIM · Sortierung 3",
+                    "bg": "LIM · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 2085,
+                    "previous": 1564
+                  }
+                }
+              ]
+            },
+            {
+              "id": "lim-dispatch",
+              "label": {
+                "en": "LIM · Dispatch",
+                "de": "LIM · Versand",
+                "bg": "LIM · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "lim-dispatch-1",
+                  "label": {
+                    "en": "LIM · Dispatch 1",
+                    "de": "LIM · Versand 1",
+                    "bg": "LIM · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 258,
+                    "previous": 307
+                  }
+                },
+                {
+                  "id": "lim-dispatch-2",
+                  "label": {
+                    "en": "LIM · Dispatch 2",
+                    "de": "LIM · Versand 2",
+                    "bg": "LIM · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 341,
+                    "previous": 256
+                  }
+                },
+                {
+                  "id": "lim-dispatch-3",
+                  "label": {
+                    "en": "LIM · Dispatch 3",
+                    "de": "LIM · Versand 3",
+                    "bg": "LIM · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 424,
+                    "previous": 341
+                  }
+                }
+              ]
+            },
+            {
+              "id": "lim-returns",
+              "label": {
+                "en": "LIM · Returns",
+                "de": "LIM · Retouren",
+                "bg": "LIM · Връщания"
+              },
+              "children": [
+                {
+                  "id": "lim-returns-1",
+                  "label": {
+                    "en": "LIM · Returns 1",
+                    "de": "LIM · Retouren 1",
+                    "bg": "LIM · Връщания 1"
+                  },
+                  "data": {
+                    "value": 497,
+                    "previous": 373
+                  }
+                },
+                {
+                  "id": "lim-returns-2",
+                  "label": {
+                    "en": "LIM · Returns 2",
+                    "de": "LIM · Retouren 2",
+                    "bg": "LIM · Връщания 2"
+                  },
+                  "data": {
+                    "value": 580,
+                    "previous": 467
+                  }
+                },
+                {
+                  "id": "lim-returns-3",
+                  "label": {
+                    "en": "LIM · Returns 3",
+                    "de": "LIM · Retouren 3",
+                    "bg": "LIM · Връщания 3"
+                  },
+                  "data": {
+                    "value": 663,
+                    "previous": 570
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asia",
+      "label": {
+        "en": "Asia",
+        "de": "Asien",
+        "bg": "Азия"
+      },
+      "children": [
+        {
+          "id": "sin",
+          "label": {
+            "en": "Singapore",
+            "de": "Singapur",
+            "bg": "Сингапур"
+          },
+          "children": [
+            {
+              "id": "sin-inbound",
+              "label": {
+                "en": "SIN · Inbound",
+                "de": "SIN · Wareneingang",
+                "bg": "SIN · Приемане"
+              },
+              "children": [
+                {
+                  "id": "sin-inbound-1",
+                  "label": {
+                    "en": "SIN · Inbound 1",
+                    "de": "SIN · Wareneingang 1",
+                    "bg": "SIN · Приемане 1"
+                  },
+                  "data": {
+                    "value": 741,
+                    "previous": 678
+                  }
+                },
+                {
+                  "id": "sin-inbound-2",
+                  "label": {
+                    "en": "SIN · Inbound 2",
+                    "de": "SIN · Wareneingang 2",
+                    "bg": "SIN · Приемане 2"
+                  },
+                  "data": {
+                    "value": 824,
+                    "previous": 799
+                  }
+                },
+                {
+                  "id": "sin-inbound-3",
+                  "label": {
+                    "en": "SIN · Inbound 3",
+                    "de": "SIN · Wareneingang 3",
+                    "bg": "SIN · Приемане 3"
+                  },
+                  "data": {
+                    "value": 907,
+                    "previous": 930
+                  }
+                }
+              ]
+            },
+            {
+              "id": "sin-sortation",
+              "label": {
+                "en": "SIN · Sortation",
+                "de": "SIN · Sortierung",
+                "bg": "SIN · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "sin-sortation-1",
+                  "label": {
+                    "en": "SIN · Sortation 1",
+                    "de": "SIN · Sortierung 1",
+                    "bg": "SIN · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 980,
+                    "previous": 951
+                  }
+                },
+                {
+                  "id": "sin-sortation-2",
+                  "label": {
+                    "en": "SIN · Sortation 2",
+                    "de": "SIN · Sortierung 2",
+                    "bg": "SIN · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 1063,
+                    "previous": 1090
+                  }
+                },
+                {
+                  "id": "sin-sortation-3",
+                  "label": {
+                    "en": "SIN · Sortation 3",
+                    "de": "SIN · Sortierung 3",
+                    "bg": "SIN · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 1146,
+                    "previous": 1238
+                  }
+                }
+              ]
+            },
+            {
+              "id": "sin-dispatch",
+              "label": {
+                "en": "SIN · Dispatch",
+                "de": "SIN · Versand",
+                "bg": "SIN · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "sin-dispatch-1",
+                  "label": {
+                    "en": "SIN · Dispatch 1",
+                    "de": "SIN · Versand 1",
+                    "bg": "SIN · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 1219,
+                    "previous": 1249
+                  }
+                },
+                {
+                  "id": "sin-dispatch-2",
+                  "label": {
+                    "en": "SIN · Dispatch 2",
+                    "de": "SIN · Versand 2",
+                    "bg": "SIN · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 1302,
+                    "previous": 1406
+                  }
+                },
+                {
+                  "id": "sin-dispatch-3",
+                  "label": {
+                    "en": "SIN · Dispatch 3",
+                    "de": "SIN · Versand 3",
+                    "bg": "SIN · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 1385,
+                    "previous": 1572
+                  }
+                }
+              ]
+            },
+            {
+              "id": "sin-returns",
+              "label": {
+                "en": "SIN · Returns",
+                "de": "SIN · Retouren",
+                "bg": "SIN · Връщания"
+              },
+              "children": [
+                {
+                  "id": "sin-returns-1",
+                  "label": {
+                    "en": "SIN · Returns 1",
+                    "de": "SIN · Retouren 1",
+                    "bg": "SIN · Връщания 1"
+                  },
+                  "data": {
+                    "value": 1458,
+                    "previous": 1575
+                  }
+                },
+                {
+                  "id": "sin-returns-2",
+                  "label": {
+                    "en": "SIN · Returns 2",
+                    "de": "SIN · Retouren 2",
+                    "bg": "SIN · Връщания 2"
+                  },
+                  "data": {
+                    "value": 1541,
+                    "previous": 1749
+                  }
+                },
+                {
+                  "id": "sin-returns-3",
+                  "label": {
+                    "en": "SIN · Returns 3",
+                    "de": "SIN · Retouren 3",
+                    "bg": "SIN · Връщания 3"
+                  },
+                  "data": {
+                    "value": 1624,
+                    "previous": 1933
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nrt",
+          "label": {
+            "en": "Tokyo",
+            "de": "Tokio",
+            "bg": "Токио"
+          },
+          "children": [
+            {
+              "id": "nrt-inbound",
+              "label": {
+                "en": "NRT · Inbound",
+                "de": "NRT · Wareneingang",
+                "bg": "NRT · Приемане"
+              },
+              "children": [
+                {
+                  "id": "nrt-inbound-1",
+                  "label": {
+                    "en": "NRT · Inbound 1",
+                    "de": "NRT · Wareneingang 1",
+                    "bg": "NRT · Приемане 1"
+                  },
+                  "data": {
+                    "value": 1211,
+                    "previous": 1175
+                  }
+                },
+                {
+                  "id": "nrt-inbound-2",
+                  "label": {
+                    "en": "NRT · Inbound 2",
+                    "de": "NRT · Wareneingang 2",
+                    "bg": "NRT · Приемане 2"
+                  },
+                  "data": {
+                    "value": 1294,
+                    "previous": 1326
+                  }
+                },
+                {
+                  "id": "nrt-inbound-3",
+                  "label": {
+                    "en": "NRT · Inbound 3",
+                    "de": "NRT · Wareneingang 3",
+                    "bg": "NRT · Приемане 3"
+                  },
+                  "data": {
+                    "value": 1377,
+                    "previous": 1487
+                  }
+                }
+              ]
+            },
+            {
+              "id": "nrt-sortation",
+              "label": {
+                "en": "NRT · Sortation",
+                "de": "NRT · Sortierung",
+                "bg": "NRT · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "nrt-sortation-1",
+                  "label": {
+                    "en": "NRT · Sortation 1",
+                    "de": "NRT · Sortierung 1",
+                    "bg": "NRT · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 1450,
+                    "previous": 1486
+                  }
+                },
+                {
+                  "id": "nrt-sortation-2",
+                  "label": {
+                    "en": "NRT · Sortation 2",
+                    "de": "NRT · Sortierung 2",
+                    "bg": "NRT · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 1533,
+                    "previous": 1656
+                  }
+                },
+                {
+                  "id": "nrt-sortation-3",
+                  "label": {
+                    "en": "NRT · Sortation 3",
+                    "de": "NRT · Sortierung 3",
+                    "bg": "NRT · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 1616,
+                    "previous": 1834
+                  }
+                }
+              ]
+            },
+            {
+              "id": "nrt-dispatch",
+              "label": {
+                "en": "NRT · Dispatch",
+                "de": "NRT · Versand",
+                "bg": "NRT · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "nrt-dispatch-1",
+                  "label": {
+                    "en": "NRT · Dispatch 1",
+                    "de": "NRT · Versand 1",
+                    "bg": "NRT · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 1689,
+                    "previous": 1824
+                  }
+                },
+                {
+                  "id": "nrt-dispatch-2",
+                  "label": {
+                    "en": "NRT · Dispatch 2",
+                    "de": "NRT · Versand 2",
+                    "bg": "NRT · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 1772,
+                    "previous": 2011
+                  }
+                },
+                {
+                  "id": "nrt-dispatch-3",
+                  "label": {
+                    "en": "NRT · Dispatch 3",
+                    "de": "NRT · Versand 3",
+                    "bg": "NRT · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 1855,
+                    "previous": 2207
+                  }
+                }
+              ]
+            },
+            {
+              "id": "nrt-returns",
+              "label": {
+                "en": "NRT · Returns",
+                "de": "NRT · Retouren",
+                "bg": "NRT · Връщания"
+              },
+              "children": [
+                {
+                  "id": "nrt-returns-1",
+                  "label": {
+                    "en": "NRT · Returns 1",
+                    "de": "NRT · Retouren 1",
+                    "bg": "NRT · Връщания 1"
+                  },
+                  "data": {
+                    "value": 1928,
+                    "previous": 2188
+                  }
+                },
+                {
+                  "id": "nrt-returns-2",
+                  "label": {
+                    "en": "NRT · Returns 2",
+                    "de": "NRT · Retouren 2",
+                    "bg": "NRT · Връщания 2"
+                  },
+                  "data": {
+                    "value": 2011,
+                    "previous": 2393
+                  }
+                },
+                {
+                  "id": "nrt-returns-3",
+                  "label": {
+                    "en": "NRT · Returns 3",
+                    "de": "NRT · Retouren 3",
+                    "bg": "NRT · Връщания 3"
+                  },
+                  "data": {
+                    "value": 194,
+                    "previous": 146
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "icn",
+          "label": {
+            "en": "Seoul",
+            "de": "Seoul",
+            "bg": "Сеул"
+          },
+          "children": [
+            {
+              "id": "icn-inbound",
+              "label": {
+                "en": "ICN · Inbound",
+                "de": "ICN · Wareneingang",
+                "bg": "ICN · Приемане"
+              },
+              "children": [
+                {
+                  "id": "icn-inbound-1",
+                  "label": {
+                    "en": "ICN · Inbound 1",
+                    "de": "ICN · Wareneingang 1",
+                    "bg": "ICN · Приемане 1"
+                  },
+                  "data": {
+                    "value": 1681,
+                    "previous": 1723
+                  }
+                },
+                {
+                  "id": "icn-inbound-2",
+                  "label": {
+                    "en": "ICN · Inbound 2",
+                    "de": "ICN · Wareneingang 2",
+                    "bg": "ICN · Приемане 2"
+                  },
+                  "data": {
+                    "value": 1764,
+                    "previous": 1905
+                  }
+                },
+                {
+                  "id": "icn-inbound-3",
+                  "label": {
+                    "en": "ICN · Inbound 3",
+                    "de": "ICN · Wareneingang 3",
+                    "bg": "ICN · Приемане 3"
+                  },
+                  "data": {
+                    "value": 1847,
+                    "previous": 2096
+                  }
+                }
+              ]
+            },
+            {
+              "id": "icn-sortation",
+              "label": {
+                "en": "ICN · Sortation",
+                "de": "ICN · Sortierung",
+                "bg": "ICN · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "icn-sortation-1",
+                  "label": {
+                    "en": "ICN · Sortation 1",
+                    "de": "ICN · Sortierung 1",
+                    "bg": "ICN · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 1920,
+                    "previous": 2074
+                  }
+                },
+                {
+                  "id": "icn-sortation-2",
+                  "label": {
+                    "en": "ICN · Sortation 2",
+                    "de": "ICN · Sortierung 2",
+                    "bg": "ICN · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 2003,
+                    "previous": 2273
+                  }
+                },
+                {
+                  "id": "icn-sortation-3",
+                  "label": {
+                    "en": "ICN · Sortation 3",
+                    "de": "ICN · Sortierung 3",
+                    "bg": "ICN · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 2086,
+                    "previous": 2482
+                  }
+                }
+              ]
+            },
+            {
+              "id": "icn-dispatch",
+              "label": {
+                "en": "ICN · Dispatch",
+                "de": "ICN · Versand",
+                "bg": "ICN · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "icn-dispatch-1",
+                  "label": {
+                    "en": "ICN · Dispatch 1",
+                    "de": "ICN · Versand 1",
+                    "bg": "ICN · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 259,
+                    "previous": 294
+                  }
+                },
+                {
+                  "id": "icn-dispatch-2",
+                  "label": {
+                    "en": "ICN · Dispatch 2",
+                    "de": "ICN · Versand 2",
+                    "bg": "ICN · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 342,
+                    "previous": 407
+                  }
+                },
+                {
+                  "id": "icn-dispatch-3",
+                  "label": {
+                    "en": "ICN · Dispatch 3",
+                    "de": "ICN · Versand 3",
+                    "bg": "ICN · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 425,
+                    "previous": 319
+                  }
+                }
+              ]
+            },
+            {
+              "id": "icn-returns",
+              "label": {
+                "en": "ICN · Returns",
+                "de": "ICN · Retouren",
+                "bg": "ICN · Връщания"
+              },
+              "children": [
+                {
+                  "id": "icn-returns-1",
+                  "label": {
+                    "en": "ICN · Returns 1",
+                    "de": "ICN · Retouren 1",
+                    "bg": "ICN · Връщания 1"
+                  },
+                  "data": {
+                    "value": 498,
+                    "previous": 593
+                  }
+                },
+                {
+                  "id": "icn-returns-2",
+                  "label": {
+                    "en": "ICN · Returns 2",
+                    "de": "ICN · Retouren 2",
+                    "bg": "ICN · Връщания 2"
+                  },
+                  "data": {
+                    "value": 581,
+                    "previous": 436
+                  }
+                },
+                {
+                  "id": "icn-returns-3",
+                  "label": {
+                    "en": "ICN · Returns 3",
+                    "de": "ICN · Retouren 3",
+                    "bg": "ICN · Връщания 3"
+                  },
+                  "data": {
+                    "value": 664,
+                    "previous": 535
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bkk",
+          "label": {
+            "en": "Bangkok",
+            "de": "Bangkok",
+            "bg": "Банкок"
+          },
+          "children": [
+            {
+              "id": "bkk-inbound",
+              "label": {
+                "en": "BKK · Inbound",
+                "de": "BKK · Wareneingang",
+                "bg": "BKK · Приемане"
+              },
+              "children": [
+                {
+                  "id": "bkk-inbound-1",
+                  "label": {
+                    "en": "BKK · Inbound 1",
+                    "de": "BKK · Wareneingang 1",
+                    "bg": "BKK · Приемане 1"
+                  },
+                  "data": {
+                    "value": 251,
+                    "previous": 271
+                  }
+                },
+                {
+                  "id": "bkk-inbound-2",
+                  "label": {
+                    "en": "BKK · Inbound 2",
+                    "de": "BKK · Wareneingang 2",
+                    "bg": "BKK · Приемане 2"
+                  },
+                  "data": {
+                    "value": 334,
+                    "previous": 379
+                  }
+                },
+                {
+                  "id": "bkk-inbound-3",
+                  "label": {
+                    "en": "BKK · Inbound 3",
+                    "de": "BKK · Wareneingang 3",
+                    "bg": "BKK · Приемане 3"
+                  },
+                  "data": {
+                    "value": 417,
+                    "previous": 496
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bkk-sortation",
+              "label": {
+                "en": "BKK · Sortation",
+                "de": "BKK · Sortierung",
+                "bg": "BKK · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "bkk-sortation-1",
+                  "label": {
+                    "en": "BKK · Sortation 1",
+                    "de": "BKK · Sortierung 1",
+                    "bg": "BKK · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 490,
+                    "previous": 556
+                  }
+                },
+                {
+                  "id": "bkk-sortation-2",
+                  "label": {
+                    "en": "BKK · Sortation 2",
+                    "de": "BKK · Sortierung 2",
+                    "bg": "BKK · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 573,
+                    "previous": 682
+                  }
+                },
+                {
+                  "id": "bkk-sortation-3",
+                  "label": {
+                    "en": "BKK · Sortation 3",
+                    "de": "BKK · Sortierung 3",
+                    "bg": "BKK · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 656,
+                    "previous": 492
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bkk-dispatch",
+              "label": {
+                "en": "BKK · Dispatch",
+                "de": "BKK · Versand",
+                "bg": "BKK · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "bkk-dispatch-1",
+                  "label": {
+                    "en": "BKK · Dispatch 1",
+                    "de": "BKK · Versand 1",
+                    "bg": "BKK · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 729,
+                    "previous": 868
+                  }
+                },
+                {
+                  "id": "bkk-dispatch-2",
+                  "label": {
+                    "en": "BKK · Dispatch 2",
+                    "de": "BKK · Versand 2",
+                    "bg": "BKK · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 812,
+                    "previous": 609
+                  }
+                },
+                {
+                  "id": "bkk-dispatch-3",
+                  "label": {
+                    "en": "BKK · Dispatch 3",
+                    "de": "BKK · Versand 3",
+                    "bg": "BKK · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 895,
+                    "previous": 720
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bkk-returns",
+              "label": {
+                "en": "BKK · Returns",
+                "de": "BKK · Retouren",
+                "bg": "BKK · Връщания"
+              },
+              "children": [
+                {
+                  "id": "bkk-returns-1",
+                  "label": {
+                    "en": "BKK · Returns 1",
+                    "de": "BKK · Retouren 1",
+                    "bg": "BKK · Връщания 1"
+                  },
+                  "data": {
+                    "value": 968,
+                    "previous": 726
+                  }
+                },
+                {
+                  "id": "bkk-returns-2",
+                  "label": {
+                    "en": "BKK · Returns 2",
+                    "de": "BKK · Retouren 2",
+                    "bg": "BKK · Връщания 2"
+                  },
+                  "data": {
+                    "value": 1051,
+                    "previous": 846
+                  }
+                },
+                {
+                  "id": "bkk-returns-3",
+                  "label": {
+                    "en": "BKK · Returns 3",
+                    "de": "BKK · Retouren 3",
+                    "bg": "BKK · Връщания 3"
+                  },
+                  "data": {
+                    "value": 1134,
+                    "previous": 975
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bom",
+          "label": {
+            "en": "Mumbai",
+            "de": "Mumbai",
+            "bg": "Мумбай"
+          },
+          "children": [
+            {
+              "id": "bom-inbound",
+              "label": {
+                "en": "BOM · Inbound",
+                "de": "BOM · Wareneingang",
+                "bg": "BOM · Приемане"
+              },
+              "children": [
+                {
+                  "id": "bom-inbound-1",
+                  "label": {
+                    "en": "BOM · Inbound 1",
+                    "de": "BOM · Wareneingang 1",
+                    "bg": "BOM · Приемане 1"
+                  },
+                  "data": {
+                    "value": 721,
+                    "previous": 818
+                  }
+                },
+                {
+                  "id": "bom-inbound-2",
+                  "label": {
+                    "en": "BOM · Inbound 2",
+                    "de": "BOM · Wareneingang 2",
+                    "bg": "BOM · Приемане 2"
+                  },
+                  "data": {
+                    "value": 804,
+                    "previous": 957
+                  }
+                },
+                {
+                  "id": "bom-inbound-3",
+                  "label": {
+                    "en": "BOM · Inbound 3",
+                    "de": "BOM · Wareneingang 3",
+                    "bg": "BOM · Приемане 3"
+                  },
+                  "data": {
+                    "value": 887,
+                    "previous": 665
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bom-sortation",
+              "label": {
+                "en": "BOM · Sortation",
+                "de": "BOM · Sortierung",
+                "bg": "BOM · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "bom-sortation-1",
+                  "label": {
+                    "en": "BOM · Sortation 1",
+                    "de": "BOM · Sortierung 1",
+                    "bg": "BOM · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 960,
+                    "previous": 1142
+                  }
+                },
+                {
+                  "id": "bom-sortation-2",
+                  "label": {
+                    "en": "BOM · Sortation 2",
+                    "de": "BOM · Sortierung 2",
+                    "bg": "BOM · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 1043,
+                    "previous": 782
+                  }
+                },
+                {
+                  "id": "bom-sortation-3",
+                  "label": {
+                    "en": "BOM · Sortation 3",
+                    "de": "BOM · Sortierung 3",
+                    "bg": "BOM · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 1126,
+                    "previous": 906
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bom-dispatch",
+              "label": {
+                "en": "BOM · Dispatch",
+                "de": "BOM · Versand",
+                "bg": "BOM · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "bom-dispatch-1",
+                  "label": {
+                    "en": "BOM · Dispatch 1",
+                    "de": "BOM · Versand 1",
+                    "bg": "BOM · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 1199,
+                    "previous": 899
+                  }
+                },
+                {
+                  "id": "bom-dispatch-2",
+                  "label": {
+                    "en": "BOM · Dispatch 2",
+                    "de": "BOM · Versand 2",
+                    "bg": "BOM · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 1282,
+                    "previous": 1032
+                  }
+                },
+                {
+                  "id": "bom-dispatch-3",
+                  "label": {
+                    "en": "BOM · Dispatch 3",
+                    "de": "BOM · Versand 3",
+                    "bg": "BOM · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 1365,
+                    "previous": 1174
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bom-returns",
+              "label": {
+                "en": "BOM · Returns",
+                "de": "BOM · Retouren",
+                "bg": "BOM · Връщания"
+              },
+              "children": [
+                {
+                  "id": "bom-returns-1",
+                  "label": {
+                    "en": "BOM · Returns 1",
+                    "de": "BOM · Retouren 1",
+                    "bg": "BOM · Връщания 1"
+                  },
+                  "data": {
+                    "value": 1438,
+                    "previous": 1158
+                  }
+                },
+                {
+                  "id": "bom-returns-2",
+                  "label": {
+                    "en": "BOM · Returns 2",
+                    "de": "BOM · Retouren 2",
+                    "bg": "BOM · Връщания 2"
+                  },
+                  "data": {
+                    "value": 1521,
+                    "previous": 1308
+                  }
+                },
+                {
+                  "id": "bom-returns-3",
+                  "label": {
+                    "en": "BOM · Returns 3",
+                    "de": "BOM · Retouren 3",
+                    "bg": "BOM · Връщания 3"
+                  },
+                  "data": {
+                    "value": 1604,
+                    "previous": 1468
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "africa",
+      "label": {
+        "en": "Africa",
+        "de": "Afrika",
+        "bg": "Африка"
+      },
+      "children": [
+        {
+          "id": "nbo",
+          "label": {
+            "en": "Nairobi",
+            "de": "Nairobi",
+            "bg": "Найроби"
+          },
+          "children": [
+            {
+              "id": "nbo-inbound",
+              "label": {
+                "en": "NBO · Inbound",
+                "de": "NBO · Wareneingang",
+                "bg": "NBO · Приемане"
+              },
+              "children": [
+                {
+                  "id": "nbo-inbound-1",
+                  "label": {
+                    "en": "NBO · Inbound 1",
+                    "de": "NBO · Wareneingang 1",
+                    "bg": "NBO · Приемане 1"
+                  },
+                  "data": {
+                    "value": 1558,
+                    "previous": 1511
+                  }
+                },
+                {
+                  "id": "nbo-inbound-2",
+                  "label": {
+                    "en": "NBO · Inbound 2",
+                    "de": "NBO · Wareneingang 2",
+                    "bg": "NBO · Приемане 2"
+                  },
+                  "data": {
+                    "value": 1641,
+                    "previous": 1682
+                  }
+                },
+                {
+                  "id": "nbo-inbound-3",
+                  "label": {
+                    "en": "NBO · Inbound 3",
+                    "de": "NBO · Wareneingang 3",
+                    "bg": "NBO · Приемане 3"
+                  },
+                  "data": {
+                    "value": 1724,
+                    "previous": 1862
+                  }
+                }
+              ]
+            },
+            {
+              "id": "nbo-sortation",
+              "label": {
+                "en": "NBO · Sortation",
+                "de": "NBO · Sortierung",
+                "bg": "NBO · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "nbo-sortation-1",
+                  "label": {
+                    "en": "NBO · Sortation 1",
+                    "de": "NBO · Sortierung 1",
+                    "bg": "NBO · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 1797,
+                    "previous": 1842
+                  }
+                },
+                {
+                  "id": "nbo-sortation-2",
+                  "label": {
+                    "en": "NBO · Sortation 2",
+                    "de": "NBO · Sortierung 2",
+                    "bg": "NBO · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 1880,
+                    "previous": 2030
+                  }
+                },
+                {
+                  "id": "nbo-sortation-3",
+                  "label": {
+                    "en": "NBO · Sortation 3",
+                    "de": "NBO · Sortierung 3",
+                    "bg": "NBO · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 1963,
+                    "previous": 2228
+                  }
+                }
+              ]
+            },
+            {
+              "id": "nbo-dispatch",
+              "label": {
+                "en": "NBO · Dispatch",
+                "de": "NBO · Versand",
+                "bg": "NBO · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "nbo-dispatch-1",
+                  "label": {
+                    "en": "NBO · Dispatch 1",
+                    "de": "NBO · Versand 1",
+                    "bg": "NBO · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 2036,
+                    "previous": 2199
+                  }
+                },
+                {
+                  "id": "nbo-dispatch-2",
+                  "label": {
+                    "en": "NBO · Dispatch 2",
+                    "de": "NBO · Versand 2",
+                    "bg": "NBO · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 219,
+                    "previous": 249
+                  }
+                },
+                {
+                  "id": "nbo-dispatch-3",
+                  "label": {
+                    "en": "NBO · Dispatch 3",
+                    "de": "NBO · Versand 3",
+                    "bg": "NBO · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 302,
+                    "previous": 359
+                  }
+                }
+              ]
+            },
+            {
+              "id": "nbo-returns",
+              "label": {
+                "en": "NBO · Returns",
+                "de": "NBO · Retouren",
+                "bg": "NBO · Връщания"
+              },
+              "children": [
+                {
+                  "id": "nbo-returns-1",
+                  "label": {
+                    "en": "NBO · Returns 1",
+                    "de": "NBO · Retouren 1",
+                    "bg": "NBO · Връщания 1"
+                  },
+                  "data": {
+                    "value": 375,
+                    "previous": 426
+                  }
+                },
+                {
+                  "id": "nbo-returns-2",
+                  "label": {
+                    "en": "NBO · Returns 2",
+                    "de": "NBO · Retouren 2",
+                    "bg": "NBO · Връщания 2"
+                  },
+                  "data": {
+                    "value": 458,
+                    "previous": 545
+                  }
+                },
+                {
+                  "id": "nbo-returns-3",
+                  "label": {
+                    "en": "NBO · Returns 3",
+                    "de": "NBO · Retouren 3",
+                    "bg": "NBO · Връщания 3"
+                  },
+                  "data": {
+                    "value": 541,
+                    "previous": 406
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jnb",
+          "label": {
+            "en": "Johannesburg",
+            "de": "Johannesburg",
+            "bg": "Йоханесбург"
+          },
+          "children": [
+            {
+              "id": "jnb-inbound",
+              "label": {
+                "en": "JNB · Inbound",
+                "de": "JNB · Wareneingang",
+                "bg": "JNB · Приемане"
+              },
+              "children": [
+                {
+                  "id": "jnb-inbound-1",
+                  "label": {
+                    "en": "JNB · Inbound 1",
+                    "de": "JNB · Wareneingang 1",
+                    "bg": "JNB · Приемане 1"
+                  },
+                  "data": {
+                    "value": 2059,
+                    "previous": 2110
+                  }
+                },
+                {
+                  "id": "jnb-inbound-2",
+                  "label": {
+                    "en": "JNB · Inbound 2",
+                    "de": "JNB · Wareneingang 2",
+                    "bg": "JNB · Приемане 2"
+                  },
+                  "data": {
+                    "value": 242,
+                    "previous": 261
+                  }
+                },
+                {
+                  "id": "jnb-inbound-3",
+                  "label": {
+                    "en": "JNB · Inbound 3",
+                    "de": "JNB · Wareneingang 3",
+                    "bg": "JNB · Приемане 3"
+                  },
+                  "data": {
+                    "value": 325,
+                    "previous": 369
+                  }
+                }
+              ]
+            },
+            {
+              "id": "jnb-sortation",
+              "label": {
+                "en": "JNB · Sortation",
+                "de": "JNB · Sortierung",
+                "bg": "JNB · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "jnb-sortation-1",
+                  "label": {
+                    "en": "JNB · Sortation 1",
+                    "de": "JNB · Sortierung 1",
+                    "bg": "JNB · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 398,
+                    "previous": 430
+                  }
+                },
+                {
+                  "id": "jnb-sortation-2",
+                  "label": {
+                    "en": "JNB · Sortation 2",
+                    "de": "JNB · Sortierung 2",
+                    "bg": "JNB · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 481,
+                    "previous": 546
+                  }
+                },
+                {
+                  "id": "jnb-sortation-3",
+                  "label": {
+                    "en": "JNB · Sortation 3",
+                    "de": "JNB · Sortierung 3",
+                    "bg": "JNB · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 564,
+                    "previous": 671
+                  }
+                }
+              ]
+            },
+            {
+              "id": "jnb-dispatch",
+              "label": {
+                "en": "JNB · Dispatch",
+                "de": "JNB · Versand",
+                "bg": "JNB · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "jnb-dispatch-1",
+                  "label": {
+                    "en": "JNB · Dispatch 1",
+                    "de": "JNB · Versand 1",
+                    "bg": "JNB · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 637,
+                    "previous": 723
+                  }
+                },
+                {
+                  "id": "jnb-dispatch-2",
+                  "label": {
+                    "en": "JNB · Dispatch 2",
+                    "de": "JNB · Versand 2",
+                    "bg": "JNB · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 720,
+                    "previous": 857
+                  }
+                },
+                {
+                  "id": "jnb-dispatch-3",
+                  "label": {
+                    "en": "JNB · Dispatch 3",
+                    "de": "JNB · Versand 3",
+                    "bg": "JNB · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 803,
+                    "previous": 602
+                  }
+                }
+              ]
+            },
+            {
+              "id": "jnb-returns",
+              "label": {
+                "en": "JNB · Returns",
+                "de": "JNB · Retouren",
+                "bg": "JNB · Връщания"
+              },
+              "children": [
+                {
+                  "id": "jnb-returns-1",
+                  "label": {
+                    "en": "JNB · Returns 1",
+                    "de": "JNB · Retouren 1",
+                    "bg": "JNB · Връщания 1"
+                  },
+                  "data": {
+                    "value": 876,
+                    "previous": 1042
+                  }
+                },
+                {
+                  "id": "jnb-returns-2",
+                  "label": {
+                    "en": "JNB · Returns 2",
+                    "de": "JNB · Retouren 2",
+                    "bg": "JNB · Връщания 2"
+                  },
+                  "data": {
+                    "value": 959,
+                    "previous": 719
+                  }
+                },
+                {
+                  "id": "jnb-returns-3",
+                  "label": {
+                    "en": "JNB · Returns 3",
+                    "de": "JNB · Retouren 3",
+                    "bg": "JNB · Връщания 3"
+                  },
+                  "data": {
+                    "value": 1042,
+                    "previous": 839
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cai",
+          "label": {
+            "en": "Cairo",
+            "de": "Kairo",
+            "bg": "Кайро"
+          },
+          "children": [
+            {
+              "id": "cai-inbound",
+              "label": {
+                "en": "CAI · Inbound",
+                "de": "CAI · Wareneingang",
+                "bg": "CAI · Приемане"
+              },
+              "children": [
+                {
+                  "id": "cai-inbound-1",
+                  "label": {
+                    "en": "CAI · Inbound 1",
+                    "de": "CAI · Wareneingang 1",
+                    "bg": "CAI · Приемане 1"
+                  },
+                  "data": {
+                    "value": 660,
+                    "previous": 713
+                  }
+                },
+                {
+                  "id": "cai-inbound-2",
+                  "label": {
+                    "en": "CAI · Inbound 2",
+                    "de": "CAI · Wareneingang 2",
+                    "bg": "CAI · Приемане 2"
+                  },
+                  "data": {
+                    "value": 743,
+                    "previous": 843
+                  }
+                },
+                {
+                  "id": "cai-inbound-3",
+                  "label": {
+                    "en": "CAI · Inbound 3",
+                    "de": "CAI · Wareneingang 3",
+                    "bg": "CAI · Приемане 3"
+                  },
+                  "data": {
+                    "value": 826,
+                    "previous": 983
+                  }
+                }
+              ]
+            },
+            {
+              "id": "cai-sortation",
+              "label": {
+                "en": "CAI · Sortation",
+                "de": "CAI · Sortierung",
+                "bg": "CAI · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "cai-sortation-1",
+                  "label": {
+                    "en": "CAI · Sortation 1",
+                    "de": "CAI · Sortierung 1",
+                    "bg": "CAI · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 899,
+                    "previous": 1020
+                  }
+                },
+                {
+                  "id": "cai-sortation-2",
+                  "label": {
+                    "en": "CAI · Sortation 2",
+                    "de": "CAI · Sortierung 2",
+                    "bg": "CAI · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 982,
+                    "previous": 1169
+                  }
+                },
+                {
+                  "id": "cai-sortation-3",
+                  "label": {
+                    "en": "CAI · Sortation 3",
+                    "de": "CAI · Sortierung 3",
+                    "bg": "CAI · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 1065,
+                    "previous": 799
+                  }
+                }
+              ]
+            },
+            {
+              "id": "cai-dispatch",
+              "label": {
+                "en": "CAI · Dispatch",
+                "de": "CAI · Versand",
+                "bg": "CAI · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "cai-dispatch-1",
+                  "label": {
+                    "en": "CAI · Dispatch 1",
+                    "de": "CAI · Versand 1",
+                    "bg": "CAI · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 1138,
+                    "previous": 1354
+                  }
+                },
+                {
+                  "id": "cai-dispatch-2",
+                  "label": {
+                    "en": "CAI · Dispatch 2",
+                    "de": "CAI · Versand 2",
+                    "bg": "CAI · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 1221,
+                    "previous": 916
+                  }
+                },
+                {
+                  "id": "cai-dispatch-3",
+                  "label": {
+                    "en": "CAI · Dispatch 3",
+                    "de": "CAI · Versand 3",
+                    "bg": "CAI · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 1304,
+                    "previous": 1050
+                  }
+                }
+              ]
+            },
+            {
+              "id": "cai-returns",
+              "label": {
+                "en": "CAI · Returns",
+                "de": "CAI · Retouren",
+                "bg": "CAI · Връщания"
+              },
+              "children": [
+                {
+                  "id": "cai-returns-1",
+                  "label": {
+                    "en": "CAI · Returns 1",
+                    "de": "CAI · Retouren 1",
+                    "bg": "CAI · Връщания 1"
+                  },
+                  "data": {
+                    "value": 1377,
+                    "previous": 1033
+                  }
+                },
+                {
+                  "id": "cai-returns-2",
+                  "label": {
+                    "en": "CAI · Returns 2",
+                    "de": "CAI · Retouren 2",
+                    "bg": "CAI · Връщания 2"
+                  },
+                  "data": {
+                    "value": 1460,
+                    "previous": 1175
+                  }
+                },
+                {
+                  "id": "cai-returns-3",
+                  "label": {
+                    "en": "CAI · Returns 3",
+                    "de": "CAI · Retouren 3",
+                    "bg": "CAI · Връщания 3"
+                  },
+                  "data": {
+                    "value": 1543,
+                    "previous": 1327
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cmn",
+          "label": {
+            "en": "Casablanca",
+            "de": "Casablanca",
+            "bg": "Казабланка"
+          },
+          "children": [
+            {
+              "id": "cmn-inbound",
+              "label": {
+                "en": "CMN · Inbound",
+                "de": "CMN · Wareneingang",
+                "bg": "CMN · Приемане"
+              },
+              "children": [
+                {
+                  "id": "cmn-inbound-1",
+                  "label": {
+                    "en": "CMN · Inbound 1",
+                    "de": "CMN · Wareneingang 1",
+                    "bg": "CMN · Приемане 1"
+                  },
+                  "data": {
+                    "value": 1161,
+                    "previous": 1318
+                  }
+                },
+                {
+                  "id": "cmn-inbound-2",
+                  "label": {
+                    "en": "CMN · Inbound 2",
+                    "de": "CMN · Wareneingang 2",
+                    "bg": "CMN · Приемане 2"
+                  },
+                  "data": {
+                    "value": 1244,
+                    "previous": 1480
+                  }
+                },
+                {
+                  "id": "cmn-inbound-3",
+                  "label": {
+                    "en": "CMN · Inbound 3",
+                    "de": "CMN · Wareneingang 3",
+                    "bg": "CMN · Приемане 3"
+                  },
+                  "data": {
+                    "value": 1327,
+                    "previous": 995
+                  }
+                }
+              ]
+            },
+            {
+              "id": "cmn-sortation",
+              "label": {
+                "en": "CMN · Sortation",
+                "de": "CMN · Sortierung",
+                "bg": "CMN · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "cmn-sortation-1",
+                  "label": {
+                    "en": "CMN · Sortation 1",
+                    "de": "CMN · Sortierung 1",
+                    "bg": "CMN · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 1400,
+                    "previous": 1666
+                  }
+                },
+                {
+                  "id": "cmn-sortation-2",
+                  "label": {
+                    "en": "CMN · Sortation 2",
+                    "de": "CMN · Sortierung 2",
+                    "bg": "CMN · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 1483,
+                    "previous": 1112
+                  }
+                },
+                {
+                  "id": "cmn-sortation-3",
+                  "label": {
+                    "en": "CMN · Sortation 3",
+                    "de": "CMN · Sortierung 3",
+                    "bg": "CMN · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 1566,
+                    "previous": 1261
+                  }
+                }
+              ]
+            },
+            {
+              "id": "cmn-dispatch",
+              "label": {
+                "en": "CMN · Dispatch",
+                "de": "CMN · Versand",
+                "bg": "CMN · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "cmn-dispatch-1",
+                  "label": {
+                    "en": "CMN · Dispatch 1",
+                    "de": "CMN · Versand 1",
+                    "bg": "CMN · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 1639,
+                    "previous": 1229
+                  }
+                },
+                {
+                  "id": "cmn-dispatch-2",
+                  "label": {
+                    "en": "CMN · Dispatch 2",
+                    "de": "CMN · Versand 2",
+                    "bg": "CMN · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 1722,
+                    "previous": 1386
+                  }
+                },
+                {
+                  "id": "cmn-dispatch-3",
+                  "label": {
+                    "en": "CMN · Dispatch 3",
+                    "de": "CMN · Versand 3",
+                    "bg": "CMN · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 1805,
+                    "previous": 1552
+                  }
+                }
+              ]
+            },
+            {
+              "id": "cmn-returns",
+              "label": {
+                "en": "CMN · Returns",
+                "de": "CMN · Retouren",
+                "bg": "CMN · Връщания"
+              },
+              "children": [
+                {
+                  "id": "cmn-returns-1",
+                  "label": {
+                    "en": "CMN · Returns 1",
+                    "de": "CMN · Retouren 1",
+                    "bg": "CMN · Връщания 1"
+                  },
+                  "data": {
+                    "value": 1878,
+                    "previous": 1512
+                  }
+                },
+                {
+                  "id": "cmn-returns-2",
+                  "label": {
+                    "en": "CMN · Returns 2",
+                    "de": "CMN · Retouren 2",
+                    "bg": "CMN · Връщания 2"
+                  },
+                  "data": {
+                    "value": 1961,
+                    "previous": 1686
+                  }
+                },
+                {
+                  "id": "cmn-returns-3",
+                  "label": {
+                    "en": "CMN · Returns 3",
+                    "de": "CMN · Retouren 3",
+                    "bg": "CMN · Връщания 3"
+                  },
+                  "data": {
+                    "value": 2044,
+                    "previous": 1870
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "acc",
+          "label": {
+            "en": "Accra",
+            "de": "Accra",
+            "bg": "Акра"
+          },
+          "children": [
+            {
+              "id": "acc-inbound",
+              "label": {
+                "en": "ACC · Inbound",
+                "de": "ACC · Wareneingang",
+                "bg": "ACC · Приемане"
+              },
+              "children": [
+                {
+                  "id": "acc-inbound-1",
+                  "label": {
+                    "en": "ACC · Inbound 1",
+                    "de": "ACC · Wareneingang 1",
+                    "bg": "ACC · Приемане 1"
+                  },
+                  "data": {
+                    "value": 1662,
+                    "previous": 1978
+                  }
+                },
+                {
+                  "id": "acc-inbound-2",
+                  "label": {
+                    "en": "ACC · Inbound 2",
+                    "de": "ACC · Wareneingang 2",
+                    "bg": "ACC · Приемане 2"
+                  },
+                  "data": {
+                    "value": 1745,
+                    "previous": 1309
+                  }
+                },
+                {
+                  "id": "acc-inbound-3",
+                  "label": {
+                    "en": "ACC · Inbound 3",
+                    "de": "ACC · Wareneingang 3",
+                    "bg": "ACC · Приемане 3"
+                  },
+                  "data": {
+                    "value": 1828,
+                    "previous": 1472
+                  }
+                }
+              ]
+            },
+            {
+              "id": "acc-sortation",
+              "label": {
+                "en": "ACC · Sortation",
+                "de": "ACC · Sortierung",
+                "bg": "ACC · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "acc-sortation-1",
+                  "label": {
+                    "en": "ACC · Sortation 1",
+                    "de": "ACC · Sortierung 1",
+                    "bg": "ACC · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 1901,
+                    "previous": 1426
+                  }
+                },
+                {
+                  "id": "acc-sortation-2",
+                  "label": {
+                    "en": "ACC · Sortation 2",
+                    "de": "ACC · Sortierung 2",
+                    "bg": "ACC · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 1984,
+                    "previous": 1597
+                  }
+                },
+                {
+                  "id": "acc-sortation-3",
+                  "label": {
+                    "en": "ACC · Sortation 3",
+                    "de": "ACC · Sortierung 3",
+                    "bg": "ACC · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 2067,
+                    "previous": 1778
+                  }
+                }
+              ]
+            },
+            {
+              "id": "acc-dispatch",
+              "label": {
+                "en": "ACC · Dispatch",
+                "de": "ACC · Versand",
+                "bg": "ACC · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "acc-dispatch-1",
+                  "label": {
+                    "en": "ACC · Dispatch 1",
+                    "de": "ACC · Versand 1",
+                    "bg": "ACC · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 240,
+                    "previous": 193
+                  }
+                },
+                {
+                  "id": "acc-dispatch-2",
+                  "label": {
+                    "en": "ACC · Dispatch 2",
+                    "de": "ACC · Versand 2",
+                    "bg": "ACC · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 323,
+                    "previous": 278
+                  }
+                },
+                {
+                  "id": "acc-dispatch-3",
+                  "label": {
+                    "en": "ACC · Dispatch 3",
+                    "de": "ACC · Versand 3",
+                    "bg": "ACC · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 406,
+                    "previous": 371
+                  }
+                }
+              ]
+            },
+            {
+              "id": "acc-returns",
+              "label": {
+                "en": "ACC · Returns",
+                "de": "ACC · Retouren",
+                "bg": "ACC · Връщания"
+              },
+              "children": [
+                {
+                  "id": "acc-returns-1",
+                  "label": {
+                    "en": "ACC · Returns 1",
+                    "de": "ACC · Retouren 1",
+                    "bg": "ACC · Връщания 1"
+                  },
+                  "data": {
+                    "value": 479,
+                    "previous": 412
+                  }
+                },
+                {
+                  "id": "acc-returns-2",
+                  "label": {
+                    "en": "ACC · Returns 2",
+                    "de": "ACC · Retouren 2",
+                    "bg": "ACC · Връщания 2"
+                  },
+                  "data": {
+                    "value": 562,
+                    "previous": 514
+                  }
+                },
+                {
+                  "id": "acc-returns-3",
+                  "label": {
+                    "en": "ACC · Returns 3",
+                    "de": "ACC · Retouren 3",
+                    "bg": "ACC · Връщания 3"
+                  },
+                  "data": {
+                    "value": 645,
+                    "previous": 626
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oceania",
+      "label": {
+        "en": "Oceania",
+        "de": "Ozeanien",
+        "bg": "Океания"
+      },
+      "children": [
+        {
+          "id": "syd",
+          "label": {
+            "en": "Sydney",
+            "de": "Sydney",
+            "bg": "Сидни"
+          },
+          "children": [
+            {
+              "id": "syd-inbound",
+              "label": {
+                "en": "SYD · Inbound",
+                "de": "SYD · Wareneingang",
+                "bg": "SYD · Приемане"
+              },
+              "children": [
+                {
+                  "id": "syd-inbound-1",
+                  "label": {
+                    "en": "SYD · Inbound 1",
+                    "de": "SYD · Wareneingang 1",
+                    "bg": "SYD · Приемане 1"
+                  },
+                  "data": {
+                    "value": 475,
+                    "previous": 487
+                  }
+                },
+                {
+                  "id": "syd-inbound-2",
+                  "label": {
+                    "en": "SYD · Inbound 2",
+                    "de": "SYD · Wareneingang 2",
+                    "bg": "SYD · Приемане 2"
+                  },
+                  "data": {
+                    "value": 558,
+                    "previous": 603
+                  }
+                },
+                {
+                  "id": "syd-inbound-3",
+                  "label": {
+                    "en": "SYD · Inbound 3",
+                    "de": "SYD · Wareneingang 3",
+                    "bg": "SYD · Приемане 3"
+                  },
+                  "data": {
+                    "value": 641,
+                    "previous": 728
+                  }
+                }
+              ]
+            },
+            {
+              "id": "syd-sortation",
+              "label": {
+                "en": "SYD · Sortation",
+                "de": "SYD · Sortierung",
+                "bg": "SYD · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "syd-sortation-1",
+                  "label": {
+                    "en": "SYD · Sortation 1",
+                    "de": "SYD · Sortierung 1",
+                    "bg": "SYD · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 714,
+                    "previous": 771
+                  }
+                },
+                {
+                  "id": "syd-sortation-2",
+                  "label": {
+                    "en": "SYD · Sortation 2",
+                    "de": "SYD · Sortierung 2",
+                    "bg": "SYD · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 797,
+                    "previous": 905
+                  }
+                },
+                {
+                  "id": "syd-sortation-3",
+                  "label": {
+                    "en": "SYD · Sortation 3",
+                    "de": "SYD · Sortierung 3",
+                    "bg": "SYD · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 880,
+                    "previous": 1047
+                  }
+                }
+              ]
+            },
+            {
+              "id": "syd-dispatch",
+              "label": {
+                "en": "SYD · Dispatch",
+                "de": "SYD · Versand",
+                "bg": "SYD · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "syd-dispatch-1",
+                  "label": {
+                    "en": "SYD · Dispatch 1",
+                    "de": "SYD · Versand 1",
+                    "bg": "SYD · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 953,
+                    "previous": 1082
+                  }
+                },
+                {
+                  "id": "syd-dispatch-2",
+                  "label": {
+                    "en": "SYD · Dispatch 2",
+                    "de": "SYD · Versand 2",
+                    "bg": "SYD · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 1036,
+                    "previous": 1233
+                  }
+                },
+                {
+                  "id": "syd-dispatch-3",
+                  "label": {
+                    "en": "SYD · Dispatch 3",
+                    "de": "SYD · Versand 3",
+                    "bg": "SYD · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 1119,
+                    "previous": 839
+                  }
+                }
+              ]
+            },
+            {
+              "id": "syd-returns",
+              "label": {
+                "en": "SYD · Returns",
+                "de": "SYD · Retouren",
+                "bg": "SYD · Връщания"
+              },
+              "children": [
+                {
+                  "id": "syd-returns-1",
+                  "label": {
+                    "en": "SYD · Returns 1",
+                    "de": "SYD · Retouren 1",
+                    "bg": "SYD · Връщания 1"
+                  },
+                  "data": {
+                    "value": 1192,
+                    "previous": 1418
+                  }
+                },
+                {
+                  "id": "syd-returns-2",
+                  "label": {
+                    "en": "SYD · Returns 2",
+                    "de": "SYD · Retouren 2",
+                    "bg": "SYD · Връщания 2"
+                  },
+                  "data": {
+                    "value": 1275,
+                    "previous": 956
+                  }
+                },
+                {
+                  "id": "syd-returns-3",
+                  "label": {
+                    "en": "SYD · Returns 3",
+                    "de": "SYD · Retouren 3",
+                    "bg": "SYD · Връщания 3"
+                  },
+                  "data": {
+                    "value": 1358,
+                    "previous": 1093
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mel",
+          "label": {
+            "en": "Melbourne",
+            "de": "Melbourne",
+            "bg": "Мелбърн"
+          },
+          "children": [
+            {
+              "id": "mel-inbound",
+              "label": {
+                "en": "MEL · Inbound",
+                "de": "MEL · Wareneingang",
+                "bg": "MEL · Приемане"
+              },
+              "children": [
+                {
+                  "id": "mel-inbound-1",
+                  "label": {
+                    "en": "MEL · Inbound 1",
+                    "de": "MEL · Wareneingang 1",
+                    "bg": "MEL · Приемане 1"
+                  },
+                  "data": {
+                    "value": 1007,
+                    "previous": 1088
+                  }
+                },
+                {
+                  "id": "mel-inbound-2",
+                  "label": {
+                    "en": "MEL · Inbound 2",
+                    "de": "MEL · Wareneingang 2",
+                    "bg": "MEL · Приемане 2"
+                  },
+                  "data": {
+                    "value": 1090,
+                    "previous": 1237
+                  }
+                },
+                {
+                  "id": "mel-inbound-3",
+                  "label": {
+                    "en": "MEL · Inbound 3",
+                    "de": "MEL · Wareneingang 3",
+                    "bg": "MEL · Приемане 3"
+                  },
+                  "data": {
+                    "value": 1173,
+                    "previous": 1396
+                  }
+                }
+              ]
+            },
+            {
+              "id": "mel-sortation",
+              "label": {
+                "en": "MEL · Sortation",
+                "de": "MEL · Sortierung",
+                "bg": "MEL · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "mel-sortation-1",
+                  "label": {
+                    "en": "MEL · Sortation 1",
+                    "de": "MEL · Sortierung 1",
+                    "bg": "MEL · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 1246,
+                    "previous": 1414
+                  }
+                },
+                {
+                  "id": "mel-sortation-2",
+                  "label": {
+                    "en": "MEL · Sortation 2",
+                    "de": "MEL · Sortierung 2",
+                    "bg": "MEL · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 1329,
+                    "previous": 1582
+                  }
+                },
+                {
+                  "id": "mel-sortation-3",
+                  "label": {
+                    "en": "MEL · Sortation 3",
+                    "de": "MEL · Sortierung 3",
+                    "bg": "MEL · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 1412,
+                    "previous": 1059
+                  }
+                }
+              ]
+            },
+            {
+              "id": "mel-dispatch",
+              "label": {
+                "en": "MEL · Dispatch",
+                "de": "MEL · Versand",
+                "bg": "MEL · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "mel-dispatch-1",
+                  "label": {
+                    "en": "MEL · Dispatch 1",
+                    "de": "MEL · Versand 1",
+                    "bg": "MEL · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 1485,
+                    "previous": 1767
+                  }
+                },
+                {
+                  "id": "mel-dispatch-2",
+                  "label": {
+                    "en": "MEL · Dispatch 2",
+                    "de": "MEL · Versand 2",
+                    "bg": "MEL · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 1568,
+                    "previous": 1176
+                  }
+                },
+                {
+                  "id": "mel-dispatch-3",
+                  "label": {
+                    "en": "MEL · Dispatch 3",
+                    "de": "MEL · Versand 3",
+                    "bg": "MEL · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 1651,
+                    "previous": 1329
+                  }
+                }
+              ]
+            },
+            {
+              "id": "mel-returns",
+              "label": {
+                "en": "MEL · Returns",
+                "de": "MEL · Retouren",
+                "bg": "MEL · Връщания"
+              },
+              "children": [
+                {
+                  "id": "mel-returns-1",
+                  "label": {
+                    "en": "MEL · Returns 1",
+                    "de": "MEL · Retouren 1",
+                    "bg": "MEL · Връщания 1"
+                  },
+                  "data": {
+                    "value": 1724,
+                    "previous": 1293
+                  }
+                },
+                {
+                  "id": "mel-returns-2",
+                  "label": {
+                    "en": "MEL · Returns 2",
+                    "de": "MEL · Retouren 2",
+                    "bg": "MEL · Връщания 2"
+                  },
+                  "data": {
+                    "value": 1807,
+                    "previous": 1455
+                  }
+                },
+                {
+                  "id": "mel-returns-3",
+                  "label": {
+                    "en": "MEL · Returns 3",
+                    "de": "MEL · Retouren 3",
+                    "bg": "MEL · Връщания 3"
+                  },
+                  "data": {
+                    "value": 1890,
+                    "previous": 1625
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bne",
+          "label": {
+            "en": "Brisbane",
+            "de": "Brisbane",
+            "bg": "Бризбън"
+          },
+          "children": [
+            {
+              "id": "bne-inbound",
+              "label": {
+                "en": "BNE · Inbound",
+                "de": "BNE · Wareneingang",
+                "bg": "BNE · Приемане"
+              },
+              "children": [
+                {
+                  "id": "bne-inbound-1",
+                  "label": {
+                    "en": "BNE · Inbound 1",
+                    "de": "BNE · Wareneingang 1",
+                    "bg": "BNE · Приемане 1"
+                  },
+                  "data": {
+                    "value": 1539,
+                    "previous": 1747
+                  }
+                },
+                {
+                  "id": "bne-inbound-2",
+                  "label": {
+                    "en": "BNE · Inbound 2",
+                    "de": "BNE · Wareneingang 2",
+                    "bg": "BNE · Приемане 2"
+                  },
+                  "data": {
+                    "value": 1622,
+                    "previous": 1930
+                  }
+                },
+                {
+                  "id": "bne-inbound-3",
+                  "label": {
+                    "en": "BNE · Inbound 3",
+                    "de": "BNE · Wareneingang 3",
+                    "bg": "BNE · Приемане 3"
+                  },
+                  "data": {
+                    "value": 1705,
+                    "previous": 1279
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bne-sortation",
+              "label": {
+                "en": "BNE · Sortation",
+                "de": "BNE · Sortierung",
+                "bg": "BNE · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "bne-sortation-1",
+                  "label": {
+                    "en": "BNE · Sortation 1",
+                    "de": "BNE · Sortierung 1",
+                    "bg": "BNE · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 1778,
+                    "previous": 2116
+                  }
+                },
+                {
+                  "id": "bne-sortation-2",
+                  "label": {
+                    "en": "BNE · Sortation 2",
+                    "de": "BNE · Sortierung 2",
+                    "bg": "BNE · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 1861,
+                    "previous": 1396
+                  }
+                },
+                {
+                  "id": "bne-sortation-3",
+                  "label": {
+                    "en": "BNE · Sortation 3",
+                    "de": "BNE · Sortierung 3",
+                    "bg": "BNE · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 1944,
+                    "previous": 1565
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bne-dispatch",
+              "label": {
+                "en": "BNE · Dispatch",
+                "de": "BNE · Versand",
+                "bg": "BNE · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "bne-dispatch-1",
+                  "label": {
+                    "en": "BNE · Dispatch 1",
+                    "de": "BNE · Versand 1",
+                    "bg": "BNE · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 2017,
+                    "previous": 1513
+                  }
+                },
+                {
+                  "id": "bne-dispatch-2",
+                  "label": {
+                    "en": "BNE · Dispatch 2",
+                    "de": "BNE · Versand 2",
+                    "bg": "BNE · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 200,
+                    "previous": 161
+                  }
+                },
+                {
+                  "id": "bne-dispatch-3",
+                  "label": {
+                    "en": "BNE · Dispatch 3",
+                    "de": "BNE · Versand 3",
+                    "bg": "BNE · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 283,
+                    "previous": 243
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bne-returns",
+              "label": {
+                "en": "BNE · Returns",
+                "de": "BNE · Retouren",
+                "bg": "BNE · Връщания"
+              },
+              "children": [
+                {
+                  "id": "bne-returns-1",
+                  "label": {
+                    "en": "BNE · Returns 1",
+                    "de": "BNE · Retouren 1",
+                    "bg": "BNE · Връщания 1"
+                  },
+                  "data": {
+                    "value": 356,
+                    "previous": 287
+                  }
+                },
+                {
+                  "id": "bne-returns-2",
+                  "label": {
+                    "en": "BNE · Returns 2",
+                    "de": "BNE · Retouren 2",
+                    "bg": "BNE · Връщания 2"
+                  },
+                  "data": {
+                    "value": 439,
+                    "previous": 378
+                  }
+                },
+                {
+                  "id": "bne-returns-3",
+                  "label": {
+                    "en": "BNE · Returns 3",
+                    "de": "BNE · Retouren 3",
+                    "bg": "BNE · Връщания 3"
+                  },
+                  "data": {
+                    "value": 522,
+                    "previous": 478
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "akl",
+          "label": {
+            "en": "Auckland",
+            "de": "Auckland",
+            "bg": "Окланд"
+          },
+          "children": [
+            {
+              "id": "akl-inbound",
+              "label": {
+                "en": "AKL · Inbound",
+                "de": "AKL · Wareneingang",
+                "bg": "AKL · Приемане"
+              },
+              "children": [
+                {
+                  "id": "akl-inbound-1",
+                  "label": {
+                    "en": "AKL · Inbound 1",
+                    "de": "AKL · Wareneingang 1",
+                    "bg": "AKL · Приемане 1"
+                  },
+                  "data": {
+                    "value": 2071,
+                    "previous": 2464
+                  }
+                },
+                {
+                  "id": "akl-inbound-2",
+                  "label": {
+                    "en": "AKL · Inbound 2",
+                    "de": "AKL · Wareneingang 2",
+                    "bg": "AKL · Приемане 2"
+                  },
+                  "data": {
+                    "value": 254,
+                    "previous": 191
+                  }
+                },
+                {
+                  "id": "akl-inbound-3",
+                  "label": {
+                    "en": "AKL · Inbound 3",
+                    "de": "AKL · Wareneingang 3",
+                    "bg": "AKL · Приемане 3"
+                  },
+                  "data": {
+                    "value": 337,
+                    "previous": 271
+                  }
+                }
+              ]
+            },
+            {
+              "id": "akl-sortation",
+              "label": {
+                "en": "AKL · Sortation",
+                "de": "AKL · Sortierung",
+                "bg": "AKL · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "akl-sortation-1",
+                  "label": {
+                    "en": "AKL · Sortation 1",
+                    "de": "AKL · Sortierung 1",
+                    "bg": "AKL · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 410,
+                    "previous": 308
+                  }
+                },
+                {
+                  "id": "akl-sortation-2",
+                  "label": {
+                    "en": "AKL · Sortation 2",
+                    "de": "AKL · Sortierung 2",
+                    "bg": "AKL · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 493,
+                    "previous": 397
+                  }
+                },
+                {
+                  "id": "akl-sortation-3",
+                  "label": {
+                    "en": "AKL · Sortation 3",
+                    "de": "AKL · Sortierung 3",
+                    "bg": "AKL · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 576,
+                    "previous": 495
+                  }
+                }
+              ]
+            },
+            {
+              "id": "akl-dispatch",
+              "label": {
+                "en": "AKL · Dispatch",
+                "de": "AKL · Versand",
+                "bg": "AKL · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "akl-dispatch-1",
+                  "label": {
+                    "en": "AKL · Dispatch 1",
+                    "de": "AKL · Versand 1",
+                    "bg": "AKL · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 649,
+                    "previous": 522
+                  }
+                },
+                {
+                  "id": "akl-dispatch-2",
+                  "label": {
+                    "en": "AKL · Dispatch 2",
+                    "de": "AKL · Versand 2",
+                    "bg": "AKL · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 732,
+                    "previous": 630
+                  }
+                },
+                {
+                  "id": "akl-dispatch-3",
+                  "label": {
+                    "en": "AKL · Dispatch 3",
+                    "de": "AKL · Versand 3",
+                    "bg": "AKL · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 815,
+                    "previous": 746
+                  }
+                }
+              ]
+            },
+            {
+              "id": "akl-returns",
+              "label": {
+                "en": "AKL · Returns",
+                "de": "AKL · Retouren",
+                "bg": "AKL · Връщания"
+              },
+              "children": [
+                {
+                  "id": "akl-returns-1",
+                  "label": {
+                    "en": "AKL · Returns 1",
+                    "de": "AKL · Retouren 1",
+                    "bg": "AKL · Връщания 1"
+                  },
+                  "data": {
+                    "value": 888,
+                    "previous": 764
+                  }
+                },
+                {
+                  "id": "akl-returns-2",
+                  "label": {
+                    "en": "AKL · Returns 2",
+                    "de": "AKL · Retouren 2",
+                    "bg": "AKL · Връщания 2"
+                  },
+                  "data": {
+                    "value": 971,
+                    "previous": 888
+                  }
+                },
+                {
+                  "id": "akl-returns-3",
+                  "label": {
+                    "en": "AKL · Returns 3",
+                    "de": "AKL · Retouren 3",
+                    "bg": "AKL · Връщания 3"
+                  },
+                  "data": {
+                    "value": 1054,
+                    "previous": 1022
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "per",
+          "label": {
+            "en": "Perth",
+            "de": "Perth",
+            "bg": "Пърт"
+          },
+          "children": [
+            {
+              "id": "per-inbound",
+              "label": {
+                "en": "PER · Inbound",
+                "de": "PER · Wareneingang",
+                "bg": "PER · Приемане"
+              },
+              "children": [
+                {
+                  "id": "per-inbound-1",
+                  "label": {
+                    "en": "PER · Inbound 1",
+                    "de": "PER · Wareneingang 1",
+                    "bg": "PER · Приемане 1"
+                  },
+                  "data": {
+                    "value": 703,
+                    "previous": 527
+                  }
+                },
+                {
+                  "id": "per-inbound-2",
+                  "label": {
+                    "en": "PER · Inbound 2",
+                    "de": "PER · Wareneingang 2",
+                    "bg": "PER · Приемане 2"
+                  },
+                  "data": {
+                    "value": 786,
+                    "previous": 633
+                  }
+                },
+                {
+                  "id": "per-inbound-3",
+                  "label": {
+                    "en": "PER · Inbound 3",
+                    "de": "PER · Wareneingang 3",
+                    "bg": "PER · Приемане 3"
+                  },
+                  "data": {
+                    "value": 869,
+                    "previous": 747
+                  }
+                }
+              ]
+            },
+            {
+              "id": "per-sortation",
+              "label": {
+                "en": "PER · Sortation",
+                "de": "PER · Sortierung",
+                "bg": "PER · Сортиране"
+              },
+              "children": [
+                {
+                  "id": "per-sortation-1",
+                  "label": {
+                    "en": "PER · Sortation 1",
+                    "de": "PER · Sortierung 1",
+                    "bg": "PER · Сортиране 1"
+                  },
+                  "data": {
+                    "value": 942,
+                    "previous": 758
+                  }
+                },
+                {
+                  "id": "per-sortation-2",
+                  "label": {
+                    "en": "PER · Sortation 2",
+                    "de": "PER · Sortierung 2",
+                    "bg": "PER · Сортиране 2"
+                  },
+                  "data": {
+                    "value": 1025,
+                    "previous": 882
+                  }
+                },
+                {
+                  "id": "per-sortation-3",
+                  "label": {
+                    "en": "PER · Sortation 3",
+                    "de": "PER · Sortierung 3",
+                    "bg": "PER · Сортиране 3"
+                  },
+                  "data": {
+                    "value": 1108,
+                    "previous": 1014
+                  }
+                }
+              ]
+            },
+            {
+              "id": "per-dispatch",
+              "label": {
+                "en": "PER · Dispatch",
+                "de": "PER · Versand",
+                "bg": "PER · Изпращане"
+              },
+              "children": [
+                {
+                  "id": "per-dispatch-1",
+                  "label": {
+                    "en": "PER · Dispatch 1",
+                    "de": "PER · Versand 1",
+                    "bg": "PER · Изпращане 1"
+                  },
+                  "data": {
+                    "value": 1181,
+                    "previous": 1016
+                  }
+                },
+                {
+                  "id": "per-dispatch-2",
+                  "label": {
+                    "en": "PER · Dispatch 2",
+                    "de": "PER · Versand 2",
+                    "bg": "PER · Изпращане 2"
+                  },
+                  "data": {
+                    "value": 1264,
+                    "previous": 1157
+                  }
+                },
+                {
+                  "id": "per-dispatch-3",
+                  "label": {
+                    "en": "PER · Dispatch 3",
+                    "de": "PER · Versand 3",
+                    "bg": "PER · Изпращане 3"
+                  },
+                  "data": {
+                    "value": 1347,
+                    "previous": 1307
+                  }
+                }
+              ]
+            },
+            {
+              "id": "per-returns",
+              "label": {
+                "en": "PER · Returns",
+                "de": "PER · Retouren",
+                "bg": "PER · Връщания"
+              },
+              "children": [
+                {
+                  "id": "per-returns-1",
+                  "label": {
+                    "en": "PER · Returns 1",
+                    "de": "PER · Retouren 1",
+                    "bg": "PER · Връщания 1"
+                  },
+                  "data": {
+                    "value": 1420,
+                    "previous": 1299
+                  }
+                },
+                {
+                  "id": "per-returns-2",
+                  "label": {
+                    "en": "PER · Returns 2",
+                    "de": "PER · Retouren 2",
+                    "bg": "PER · Връщания 2"
+                  },
+                  "data": {
+                    "value": 1503,
+                    "previous": 1458
+                  }
+                },
+                {
+                  "id": "per-returns-3",
+                  "label": {
+                    "en": "PER · Returns 3",
+                    "de": "PER · Retouren 3",
+                    "bg": "PER · Връщания 3"
+                  },
+                  "data": {
+                    "value": 1586,
+                    "previous": 1626
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

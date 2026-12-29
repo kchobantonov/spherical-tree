@@ -1,0 +1,35 @@
+{
+  "name": "spherical-tree-workspace",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kchobantonov/spherical-tree.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm build:libs && pnpm --filter spherical-tree-demo dev",
+    "build:libs": "vp run --cache --filter \"./packages/**\" build",
+    "build": "pnpm build:libs && pnpm --filter spherical-tree-demo build",
+    "test": "vp test run",
+    "lint": "vp lint",
+    "format": "vp fmt",
+    "fallow": "fallow",
+    "fallow:audit": "fallow audit",
+    "test:browser": "node tests/browser.ts",
+    "check": "vp fmt --check && vp lint && pnpm build && pnpm typecheck:tests && pnpm test && pnpm test:browser && pnpm fallow",
+    "typecheck:tests": "tsc -p tests/tsconfig.json",
+    "changeset": "changeset",
+    "changeset:version": "changeset version",
+    "changeset:publish": "pnpm build:libs && changeset publish"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^3.2.0",
+    "@types/node": "^22.18.0",
+    "fallow": "^3.52.0",
+    "playwright": "1.65.2",
+    "typescript": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "packageManager": "pnpm@10.28.2"
+}
